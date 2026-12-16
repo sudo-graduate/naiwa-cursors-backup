@@ -38,7 +38,7 @@ $existingTask = Get-ScheduledTask -TaskName $taskName -TaskPath '\' -ErrorAction
 if ($existingTask -and ($existingTask.Actions.Count -ne 1 -or $existingTask.Actions[0].Execute -ne $keeperFile)) {
     throw "The task named '$taskName' points to a different program."
 }
-if (-not $PSCmdlet.ShouldProcess($userIdentity.Name, 'Restore the 17 NaiwaCursors files, settings and Person Select recovery task')) {
+if (-not $PSCmdlet.ShouldProcess($userIdentity.Name, 'Restore the 17 NaiwaCursors files, settings and size recovery task')) {
     return
 }
 
@@ -115,7 +115,7 @@ namespace NaiwaBackup {
         -MultipleInstances IgnoreNew -StartWhenAvailable -ExecutionTimeLimit ([TimeSpan]::Zero) `
         -RestartCount 3 -RestartInterval (New-TimeSpan -Minutes 1)
     $task = New-ScheduledTask -Action $action -Trigger $trigger -Principal $principal -Settings $taskSettings `
-        -Description 'Restores only Person Select while the current user uses the NaiwaCursors pointer scheme.'
+        -Description 'Keeps the 17 NaiwaCursors states at the chosen size and restores them after theme reloads.'
     Register-ScheduledTask -TaskName $taskName -TaskPath '\' -InputObject $task -Force | Out-Null
     Start-ScheduledTask -TaskName $taskName -TaskPath '\'
     if (-not $refreshSucceeded) { Write-Warning 'Windows declined the immediate refresh. The cursor settings have been saved.' }

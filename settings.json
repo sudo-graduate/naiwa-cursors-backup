@@ -9,105 +9,108 @@
     32,
     48,
     64,
+    72,
     96,
     128,
     256
   ],
   "observedFrameSizePx": [
-    64,
-    64
+    72,
+    72
   ],
   "cursors": [
     {
       "role": "Arrow",
       "file": "normal_select.cur",
-      "sha256": "51092ff483c4893ea9869d6219c37d46b4d68149279aa5941b3dd9c8d3032e02"
+      "sha256": "616dc7c6e4e7c32588af3c5e46ec3927651d2059342c68a54c0820af5aa7b8ae"
     },
     {
       "role": "Help",
       "file": "help_select.cur",
-      "sha256": "b6a330ca1aad6c713d5ac2296c1b5f0562c7cbfad183b46386ee683b2f7e3f27"
+      "sha256": "808d173f55aea63c1bb58d3a5e6972e836848036d6d30813fc1916478166dfa7"
     },
     {
       "role": "AppStarting",
       "file": "working_in_background.cur",
-      "sha256": "f07f948d82ba413358ef7b814f5d5c2483d544e2d9520cb3a895b3a02b07a2d6"
+      "sha256": "9537f23289b5822b5e12357770d4ce282a2c6572ea933e6476063f14aad82616"
     },
     {
       "role": "Wait",
       "file": "busy.cur",
-      "sha256": "d8b73d807a4b040aec6cc4c44a84a98c8ed39370d2e50fdffe88319779265ea9"
+      "sha256": "864cff47bd6334b24e63e13c4dcff2d857734ba86385007fd9d9f97d8dc64ce6"
     },
     {
       "role": "Crosshair",
       "file": "precision_select.cur",
-      "sha256": "b73cb761637585a5c992395e50e2f452fb6879b45f495feabfc04458b5e8c9b7"
+      "sha256": "22667613ad581f36965530367cba8b365135066d87fb00b26e6df35bedd794ad"
     },
     {
       "role": "IBeam",
       "file": "text_select.cur",
-      "sha256": "108f981890fcf5a13bee95b058213d77ec3c5f4f0e84833a05dcdecb7f43ba6f"
+      "sha256": "58ee89c4d19fb36e79c96abd847b9875d35d27ff8f1ea53761955b6b1a7482bc"
     },
     {
       "role": "NWPen",
       "file": "handwriting.cur",
-      "sha256": "9e48c2ddd3cb5d06875185de603ff9dcd13893f7ac616efd49332cd40090b0ec"
+      "sha256": "d5698141e5537d7710887759a69f6fc9d1eeabd5f36bc8cbaf29b0afcdff90bd"
     },
     {
       "role": "No",
       "file": "unavailable.cur",
-      "sha256": "ee79128f765300f1615d9ee9acf55ebf6210ecdfd713de877577ea683fdc0b87"
+      "sha256": "850fb717934ec6a6b5f7443256d07f4dbdc718cec26c3d7eb03234dc24891d13"
     },
     {
       "role": "SizeNS",
       "file": "vertical_resize.cur",
-      "sha256": "127a4855075ed2c8f06619658ac23a7fc143e7fa79e6205bf7cc2d5a6c50b44b"
+      "sha256": "cd5483654fc577b1c5330cb017693f3da3744420bfa35a969a2e8f5882ea25ac"
     },
     {
       "role": "SizeWE",
       "file": "horizontal_resize.cur",
-      "sha256": "06da279ba8c4e99208c1131df72d2d2fe288ae0ac894737a32fad112433f7f01"
+      "sha256": "0e0d0ba077a4a31ca23313dd56f0c40a23b0b7d80417abaa63cd753c89095c4c"
     },
     {
       "role": "SizeNWSE",
       "file": "diagonal_resize_nwse.cur",
-      "sha256": "3bdc6d93c3c0014deab629299a35999dd81ed4c3e658be33c9dcb07a4cc56185"
+      "sha256": "adb1a5caf2ddb28c69a6ca39cbba21541a9a68df98af52a734f772056f4d4bc0"
     },
     {
       "role": "SizeNESW",
       "file": "diagonal_resize_nesw.cur",
-      "sha256": "d39e047870fd1db461ab8db14a20dfba6f020ab8753b75a646f7f95b04c2e10c"
+      "sha256": "ef5adbbbbf1cfda04c90a49e7d403e656030c29b600c3f9b84eea68658b16457"
     },
     {
       "role": "SizeAll",
       "file": "move.cur",
-      "sha256": "1f9e2263ee141713099559a43c6d0081451e9a3df194a13469258c95e5ae1d4d"
+      "sha256": "376b31e607815c3942587a9f0724f7019987e24399f2ccbfd1fd45ea00e16886"
     },
     {
       "role": "UpArrow",
       "file": "alternate_select.cur",
-      "sha256": "a840b515af7ade653c3fe8a878117f70c45748e5676bd1ad506adfa0c96ced45"
+      "sha256": "07054da9bf06709653233560739d33a8f28bd8371bee378ab5c2b4f3f7be8632"
     },
     {
       "role": "Hand",
       "file": "link_select.cur",
-      "sha256": "dba85a630b2b9f09c08f20b0ad80a0bf37305494f81d6bf9ec302f838de5cecd"
+      "sha256": "583bf0c0b1266cf8bea3a5f3b9358d30f70f6d2d5e9c319ece2718d508a0afd8"
     },
     {
       "role": "Pin",
       "file": "location_select.cur",
-      "sha256": "baf9f952d3b561426ebc49f3d25ab05085d4679d1373ca800e6e05fd3b9cafe3"
+      "sha256": "8e671270e3f2f48e827c326230cf61c1e54541706db03115fd3f71c8d5126cbb"
     },
     {
       "role": "Person",
       "file": "person_select.cur",
-      "sha256": "87bb69f105625243e38feefa38b951b9ec66a5f9ff103cf43a0ba100574a8a5e"
+      "sha256": "c9b00468219bdbbed178e3a953b7ec6456ff3f86da5d99a29245a2ea54efc181"
     }
   ],
   "personSelectKeeper": {
     "task": "NaiwaCursors - Keep Cursor Theme",
     "trigger": "Current user logon",
-    "scope": "Person only, while NaiwaCursors is active",
-    "sha256": "ec7bc3d92e5615f0c93ec8abd4d1108d5df11bf24fac013d019536a720e9b496"
+    "scope": "All 17 standard states, while NaiwaCursors is active",
+    "scaleNumerator": 9,
+    "scaleDenominator": 8,
+    "sha256": "04c8993c0a3c30605d1995231fc445997156c73e3030045e5f10b3adc12d7cf9"
   }
 }

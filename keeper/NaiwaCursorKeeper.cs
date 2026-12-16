@@ -6,18 +6,38 @@ using System.Threading;
 using Microsoft.Win32;
 
 [assembly: AssemblyTitle("Naiwa Cursor Theme Keeper")]
-[assembly: AssemblyDescription("Restores the Naiwa Person Select cursor after a Windows theme reload.")]
-[assembly: AssemblyVersion("1.0.0.0")]
+[assembly: AssemblyDescription("Keeps the Naiwa cursor scheme at the user's chosen visual size.")]
+[assembly: AssemblyVersion("1.1.0.0")]
 
 internal static class NaiwaCursorKeeper
 {
     private const string Scheme = "NaiwaCursors";
     private const string CursorRegistry = @"Control Panel\Cursors";
     private const int PollMilliseconds = 1200;
-    private const int NormalSelectId = 32512;
-    private const int PersonSelectId = 32672;
-    private static readonly string ArrowFile = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "normal_select.cur");
-    private static readonly string PersonFile = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "person_select.cur");
+    private const int FullCheckEvery = 5;
+    private static readonly string CursorDirectory = AppDomain.CurrentDomain.BaseDirectory;
+    private static readonly CursorRole[] Roles =
+    {
+        new CursorRole("Arrow", "normal_select.cur", 32512),
+        new CursorRole("IBeam", "text_select.cur", 32513),
+        new CursorRole("Hand", "link_select.cur", 32649),
+        new CursorRole("AppStarting", "working_in_background.cur", 32650),
+        new CursorRole("SizeNS", "vertical_resize.cur", 32645),
+        new CursorRole("SizeWE", "horizontal_resize.cur", 32644),
+        new CursorRole("SizeNWSE", "diagonal_resize_nwse.cur", 32642),
+        new CursorRole("SizeNESW", "diagonal_resize_nesw.cur", 32643),
+        new CursorRole("SizeAll", "move.cur", 32646),
+        new CursorRole("Help", "help_select.cur", 32651),
+        new CursorRole("No", "unavailable.cur", 32648),
+        new CursorRole("Wait", "busy.cur", 32514),
+        new CursorRole("UpArrow", "alternate_select.cur", 32516),
+        new CursorRole("Crosshair", "precision_select.cur", 32515),
+        new CursorRole("NWPen", "handwriting.cur", 32631),
+        new CursorRole("Pin", "location_select.cur", 32671),
+        new CursorRole("Person", "person_select.cur", 32672)
+    };
+    private static readonly CursorRole Arrow = Roles[0];
+    private static readonly CursorRole Person = Roles[Roles.Length - 1];
 
     public static int Main()
     {
@@ -47,29 +67,22 @@ internal static class NaiwaCursorKeeper
 
     private static void Monitor(IntPtr dc)
     {
-        CursorBitmap reference = null;
-        int referenceWidth = 0;
-        int referenceHeight = 0;
-        DateTime referenceWriteTime = DateTime.MinValue;
-        while (true)
+        for (int tick = 0; ; tick = (tick + 1) % FullCheckEvery)
         {
             if (NaiwaIsActive())
             {
-                CursorBitmap arrow = CursorBitmap.Read(dc, Native.LoadCursorW(IntPtr.Zero, new IntPtr(NormalSelectId)), false);
-                int width = arrow == null ? Native.GetSystemMetrics(13) : arrow.Width;
-                int height = arrow == null ? Native.GetSystemMetrics(14) : arrow.Height;
+                // Use Windows' DPI-aware nominal size as the reference, rather than the
+                // already enlarged live cursor. This keeps repeated checks stable.
+                int width = (Native.GetSystemMetrics(13) * 9 + 4) / 8;
+                int height = (Native.GetSystemMetrics(14) * 9 + 4) / 8;
                 if (width > 0 && height > 0)
                 {
-                    DateTime writeTime = File.GetLastWriteTimeUtc(PersonFile);
-                    if (reference == null || width != referenceWidth || height != referenceHeight || writeTime != referenceWriteTime)
-                    {
-                        reference = ReadFile(dc, width, height);
-                        referenceWidth = width;
-                        referenceHeight = height;
-                        referenceWriteTime = writeTime;
-                    }
-                    if (reference != null)
-                        RestorePersonIfNeeded(dc, reference, width, height);
+                    bool arrowRestored = Arrow.RestoreIfNeeded(dc, width, height);
+                    bool personRestored = Person.RestoreIfNeeded(dc, width, height);
+                    if (tick == 0 || arrowRestored || personRestored)
+                        foreach (CursorRole role in Roles)
+                            if (role != Arrow && role != Person)
+                                role.RestoreIfNeeded(dc, width, height);
                 }
             }
             Thread.Sleep(PollMilliseconds);
@@ -78,48 +91,74 @@ internal static class NaiwaCursorKeeper
 
     private static bool NaiwaIsActive()
     {
-        if (!File.Exists(PersonFile))
+        if (!File.Exists(Person.Path))
             return false;
         using (RegistryKey settings = Registry.CurrentUser.OpenSubKey(CursorRegistry, true))
         {
             if (settings == null || !Scheme.Equals(settings.GetValue("") as string, StringComparison.Ordinal) ||
-                !ArrowFile.Equals(settings.GetValue("Arrow") as string, StringComparison.OrdinalIgnoreCase))
+                !Arrow.Path.Equals(settings.GetValue("Arrow") as string, StringComparison.OrdinalIgnoreCase))
                 return false;
-            if (!PersonFile.Equals(settings.GetValue("Person") as string, StringComparison.OrdinalIgnoreCase))
-                settings.SetValue("Person", PersonFile, RegistryValueKind.ExpandString);
+            if (!Person.Path.Equals(settings.GetValue("Person") as string, StringComparison.OrdinalIgnoreCase))
+                settings.SetValue("Person", Person.Path, RegistryValueKind.ExpandString);
             return true;
         }
     }
 
-    private static CursorBitmap ReadFile(IntPtr dc, int width, int height)
+    private sealed class CursorRole
     {
-        IntPtr fileCursor = LoadPersonFile(width, height);
-        if (fileCursor == IntPtr.Zero)
-            return null;
-        try
-        {
-            return CursorBitmap.Read(dc, fileCursor, true);
-        }
-        finally
-        {
-            Native.DestroyCursor(fileCursor);
-        }
-    }
+        public readonly string Name;
+        public readonly string Path;
+        public readonly int Id;
+        private CursorBitmap reference;
+        private int referenceWidth;
+        private int referenceHeight;
+        private DateTime referenceWriteTime;
 
-    private static void RestorePersonIfNeeded(IntPtr dc, CursorBitmap reference, int width, int height)
-    {
-        CursorBitmap current = CursorBitmap.Read(dc, Native.LoadCursorW(IntPtr.Zero, new IntPtr(PersonSelectId)), true);
-        if (current != null && current.LooksLike(reference))
-            return;
+        public CursorRole(string name, string file, int id)
+        {
+            Name = name;
+            Path = System.IO.Path.Combine(CursorDirectory, file);
+            Id = id;
+        }
 
-        IntPtr replacement = LoadPersonFile(width, height);
-        if (replacement != IntPtr.Zero && !Native.SetSystemCursor(replacement, PersonSelectId))
+        public bool RestoreIfNeeded(IntPtr dc, int width, int height)
+        {
+            DateTime writeTime = File.GetLastWriteTimeUtc(Path);
+            if (reference == null || width != referenceWidth || height != referenceHeight || writeTime != referenceWriteTime)
+            {
+                IntPtr fileCursor = LoadFile(width, height);
+                if (fileCursor == IntPtr.Zero)
+                    return false;
+                try
+                {
+                    reference = CursorBitmap.Read(dc, fileCursor, true);
+                    referenceWidth = width;
+                    referenceHeight = height;
+                    referenceWriteTime = writeTime;
+                }
+                finally
+                {
+                    Native.DestroyCursor(fileCursor);
+                }
+            }
+            if (reference == null)
+                return false;
+            CursorBitmap current = CursorBitmap.Read(dc, Native.LoadCursorW(IntPtr.Zero, new IntPtr(Id)), true);
+            if (current != null && current.LooksLike(reference))
+                return false;
+            IntPtr replacement = LoadFile(width, height);
+            if (replacement == IntPtr.Zero)
+                return false;
+            if (Native.SetSystemCursor(replacement, (uint)Id))
+                return true;
             Native.DestroyCursor(replacement);
-    }
+            return false;
+        }
 
-    private static IntPtr LoadPersonFile(int width, int height)
-    {
-        return Native.LoadImageW(IntPtr.Zero, PersonFile, 2, width, height, 0x0010);
+        private IntPtr LoadFile(int width, int height)
+        {
+            return Native.LoadImageW(IntPtr.Zero, Path, 2, width, height, 0x0010);
+        }
     }
 
     private sealed class CursorBitmap
