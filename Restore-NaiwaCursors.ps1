@@ -3,6 +3,12 @@
 param()
 
 $ErrorActionPreference = 'Stop'
+function Get-VerifiedFileHash([string]$Path) {
+    $stream = [IO.File]::OpenRead($Path)
+    $sha = [Security.Cryptography.SHA256]::Create()
+    try { return [BitConverter]::ToString($sha.ComputeHash($stream)).Replace('-', '') }
+    finally { $stream.Dispose(); $sha.Dispose() }
+}
 $config = Get-Content -LiteralPath (Join-Path $PSScriptRoot 'settings.json') -Encoding UTF8 -Raw | ConvertFrom-Json
 $cursorDirectory = Join-Path $env:LOCALAPPDATA 'Microsoft\Windows\Cursors\NaiwaCursors'
 $keeperFile = Join-Path $cursorDirectory 'NaiwaCursorKeeper.exe'
@@ -29,7 +35,7 @@ $files += [pscustomobject]@{
     Sha256 = $config.personSelectKeeper.sha256
 }
 foreach ($file in $files) {
-    if ((Get-FileHash -LiteralPath $file.Source -Algorithm SHA256).Hash -ne $file.Sha256) {
+    if ((Get-VerifiedFileHash $file.Source) -ne $file.Sha256) {
         throw "Backup integrity check failed for $($file.Source)"
     }
 }
@@ -45,7 +51,7 @@ if (-not $PSCmdlet.ShouldProcess($userIdentity.Name, 'Restore the 17 NaiwaCursor
 $null = New-Item -ItemType Directory -Path $cursorDirectory -Force
 $changes = @($files | Where-Object {
     -not (Test-Path -LiteralPath $_.Destination -PathType Leaf) -or
-    (Get-FileHash -LiteralPath $_.Destination -Algorithm SHA256).Hash -ne $_.Sha256
+    (Get-VerifiedFileHash $_.Destination) -ne $_.Sha256
 })
 $existingKeeperWillChange = $existingTask -and $keeperFile -in $changes.Destination
 try {
@@ -118,6 +124,8 @@ namespace NaiwaBackup {
         -Description 'Keeps the 17 NaiwaCursors states at the chosen size and restores them after theme reloads.'
     Register-ScheduledTask -TaskName $taskName -TaskPath '\' -InputObject $task -Force | Out-Null
     Start-ScheduledTask -TaskName $taskName -TaskPath '\'
+    $extraInstaller = Join-Path $PSScriptRoot 'Install-NaiwaExtras.ps1'
+    if (Test-Path -LiteralPath $extraInstaller -PathType Leaf) { & $extraInstaller }
     if (-not $refreshSucceeded) { Write-Warning 'Windows declined the immediate refresh. The cursor settings have been saved.' }
     Write-Output 'NaiwaCursors restored for the current Windows account.'
 } catch {

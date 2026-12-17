@@ -1,0 +1,603 @@
+{
+  "adjusted": [
+    "grabbing.cur",
+    "column-select.cur"
+  ],
+  "items": [
+    {
+      "group": "system",
+      "role": "Arrow",
+      "file": "normal_select.cur",
+      "alpha_area_72": 1172.35,
+      "bbox_72": [
+        16,
+        11,
+        56,
+        61
+      ],
+      "hotspot_72": [
+        14,
+        14
+      ],
+      "sha256": "616dc7c6e4e7c32588af3c5e46ec3927651d2059342c68a54c0820af5aa7b8ae"
+    },
+    {
+      "group": "system",
+      "role": "IBeam",
+      "file": "text_select.cur",
+      "alpha_area_72": 1170.57,
+      "bbox_72": [
+        18,
+        12,
+        54,
+        60
+      ],
+      "hotspot_72": [
+        36,
+        36
+      ],
+      "sha256": "58ee89c4d19fb36e79c96abd847b9875d35d27ff8f1ea53761955b6b1a7482bc"
+    },
+    {
+      "group": "system",
+      "role": "Hand",
+      "file": "link_select.cur",
+      "alpha_area_72": 1170.95,
+      "bbox_72": [
+        8,
+        14,
+        64,
+        58
+      ],
+      "hotspot_72": [
+        12,
+        12
+      ],
+      "sha256": "583bf0c0b1266cf8bea3a5f3b9358d30f70f6d2d5e9c319ece2718d508a0afd8"
+    },
+    {
+      "group": "system",
+      "role": "AppStarting",
+      "file": "working_in_background.cur",
+      "alpha_area_72": 1629.26,
+      "bbox_72": [
+        9,
+        13,
+        66,
+        55
+      ],
+      "hotspot_72": [
+        26,
+        36
+      ],
+      "sha256": "9537f23289b5822b5e12357770d4ce282a2c6572ea933e6476063f14aad82616"
+    },
+    {
+      "group": "system",
+      "role": "SizeNS",
+      "file": "vertical_resize.cur",
+      "alpha_area_72": 1170.12,
+      "bbox_72": [
+        21,
+        1,
+        51,
+        71
+      ],
+      "hotspot_72": [
+        36,
+        36
+      ],
+      "sha256": "cd5483654fc577b1c5330cb017693f3da3744420bfa35a969a2e8f5882ea25ac"
+    },
+    {
+      "group": "system",
+      "role": "SizeWE",
+      "file": "horizontal_resize.cur",
+      "alpha_area_72": 1169.62,
+      "bbox_72": [
+        11,
+        15,
+        61,
+        57
+      ],
+      "hotspot_72": [
+        36,
+        36
+      ],
+      "sha256": "0e0d0ba077a4a31ca23313dd56f0c40a23b0b7d80417abaa63cd753c89095c4c"
+    },
+    {
+      "group": "system",
+      "role": "SizeNWSE",
+      "file": "diagonal_resize_nwse.cur",
+      "alpha_area_72": 1171.32,
+      "bbox_72": [
+        8,
+        10,
+        64,
+        62
+      ],
+      "hotspot_72": [
+        36,
+        36
+      ],
+      "sha256": "adb1a5caf2ddb28c69a6ca39cbba21541a9a68df98af52a734f772056f4d4bc0"
+    },
+    {
+      "group": "system",
+      "role": "SizeNESW",
+      "file": "diagonal_resize_nesw.cur",
+      "alpha_area_72": 1170.46,
+      "bbox_72": [
+        9,
+        10,
+        63,
+        62
+      ],
+      "hotspot_72": [
+        36,
+        36
+      ],
+      "sha256": "ef5adbbbbf1cfda04c90a49e7d403e656030c29b600c3f9b84eea68658b16457"
+    },
+    {
+      "group": "system",
+      "role": "SizeAll",
+      "file": "move.cur",
+      "alpha_area_72": 1170.54,
+      "bbox_72": [
+        11,
+        13,
+        61,
+        59
+      ],
+      "hotspot_72": [
+        36,
+        36
+      ],
+      "sha256": "376b31e607815c3942587a9f0724f7019987e24399f2ccbfd1fd45ea00e16886"
+    },
+    {
+      "group": "system",
+      "role": "Help",
+      "file": "help_select.cur",
+      "alpha_area_72": 1170.23,
+      "bbox_72": [
+        20,
+        10,
+        56,
+        61
+      ],
+      "hotspot_72": [
+        13,
+        13
+      ],
+      "sha256": "808d173f55aea63c1bb58d3a5e6972e836848036d6d30813fc1916478166dfa7"
+    },
+    {
+      "group": "system",
+      "role": "No",
+      "file": "unavailable.cur",
+      "alpha_area_72": 1171.59,
+      "bbox_72": [
+        14,
+        15,
+        58,
+        57
+      ],
+      "hotspot_72": [
+        36,
+        35
+      ],
+      "sha256": "850fb717934ec6a6b5f7443256d07f4dbdc718cec26c3d7eb03234dc24891d13"
+    },
+    {
+      "group": "system",
+      "role": "Wait",
+      "file": "busy.cur",
+      "alpha_area_72": 1417.0,
+      "bbox_72": [
+        8,
+        14,
+        66,
+        58
+      ],
+      "hotspot_72": [
+        25,
+        38
+      ],
+      "sha256": "864cff47bd6334b24e63e13c4dcff2d857734ba86385007fd9d9f97d8dc64ce6"
+    },
+    {
+      "group": "system",
+      "role": "UpArrow",
+      "file": "alternate_select.cur",
+      "alpha_area_72": 1165.95,
+      "bbox_72": [
+        18,
+        0,
+        51,
+        70
+      ],
+      "hotspot_72": [
+        36,
+        5
+      ],
+      "sha256": "07054da9bf06709653233560739d33a8f28bd8371bee378ab5c2b4f3f7be8632"
+    },
+    {
+      "group": "system",
+      "role": "Crosshair",
+      "file": "precision_select.cur",
+      "alpha_area_72": 1169.78,
+      "bbox_72": [
+        16,
+        14,
+        56,
+        58
+      ],
+      "hotspot_72": [
+        36,
+        36
+      ],
+      "sha256": "22667613ad581f36965530367cba8b365135066d87fb00b26e6df35bedd794ad"
+    },
+    {
+      "group": "system",
+      "role": "NWPen",
+      "file": "handwriting.cur",
+      "alpha_area_72": 1170.42,
+      "bbox_72": [
+        7,
+        16,
+        64,
+        56
+      ],
+      "hotspot_72": [
+        11,
+        11
+      ],
+      "sha256": "d5698141e5537d7710887759a69f6fc9d1eeabd5f36bc8cbaf29b0afcdff90bd"
+    },
+    {
+      "group": "system",
+      "role": "Pin",
+      "file": "location_select.cur",
+      "alpha_area_72": 1167.82,
+      "bbox_72": [
+        12,
+        12,
+        60,
+        60
+      ],
+      "hotspot_72": [
+        35,
+        57
+      ],
+      "sha256": "8e671270e3f2f48e827c326230cf61c1e54541706db03115fd3f71c8d5126cbb"
+    },
+    {
+      "group": "system",
+      "role": "Person",
+      "file": "person_select.cur",
+      "alpha_area_72": 1171.13,
+      "bbox_72": [
+        14,
+        12,
+        58,
+        60
+      ],
+      "hotspot_72": [
+        36,
+        36
+      ],
+      "sha256": "c9b00468219bdbbed178e3a953b7ec6456ff3f86da5d99a29245a2ea54efc181"
+    },
+    {
+      "group": "extra",
+      "role": "移动对象",
+      "file": "office-move.cur",
+      "alpha_area_72": 1159.22,
+      "bbox_72": [
+        14,
+        13,
+        54,
+        60
+      ],
+      "hotspot_72": [
+        29,
+        30
+      ],
+      "sha256": "e89cecb8a6f91cb9d25de32f3af0dfc64e9b2f2471c682874cace5527dcaf906"
+    },
+    {
+      "group": "extra",
+      "role": "正在抓取",
+      "file": "grabbing.cur",
+      "alpha_area_72": 1160.11,
+      "bbox_72": [
+        12,
+        16,
+        62,
+        60
+      ],
+      "hotspot_72": [
+        22,
+        26
+      ],
+      "sha256": "dcea2a1a0e2844c7aa36fcc0b53f80a6f073a1161f62f896528b02834f74b50d"
+    },
+    {
+      "group": "extra",
+      "role": "放大",
+      "file": "zoom-in.cur",
+      "alpha_area_72": 1159.34,
+      "bbox_72": [
+        13,
+        10,
+        55,
+        62
+      ],
+      "hotspot_72": [
+        24,
+        21
+      ],
+      "sha256": "b8e342f1631612d2177ae0b44022973f89fe027b719eeabe1b7ac10efba364b0"
+    },
+    {
+      "group": "extra",
+      "role": "缩小",
+      "file": "zoom-out.cur",
+      "alpha_area_72": 1161.75,
+      "bbox_72": [
+        15,
+        11,
+        57,
+        61
+      ],
+      "hotspot_72": [
+        27,
+        23
+      ],
+      "sha256": "c59ad92c8a3da8570b14a88031505a493771dd36b99533da1200ce7782a0163a"
+    },
+    {
+      "group": "extra",
+      "role": "旋转对象",
+      "file": "office-rotate.cur",
+      "alpha_area_72": 1160.2,
+      "bbox_72": [
+        11,
+        13,
+        58,
+        60
+      ],
+      "hotspot_72": [
+        55,
+        24
+      ],
+      "sha256": "5ccb61f2be1fea640c65693dec0279999cb678114bebb247933556713dc86146"
+    },
+    {
+      "group": "extra",
+      "role": "格式刷",
+      "file": "format-painter.cur",
+      "alpha_area_72": 1160.49,
+      "bbox_72": [
+        14,
+        11,
+        57,
+        62
+      ],
+      "hotspot_72": [
+        15,
+        11
+      ],
+      "sha256": "c7629686c498a7daed4501cb1954389c3f15972d683529546aeb6abc8e1fbc5e"
+    },
+    {
+      "group": "extra",
+      "role": "橡皮擦",
+      "file": "eraser.cur",
+      "alpha_area_72": 1159.7,
+      "bbox_72": [
+        15,
+        12,
+        56,
+        60
+      ],
+      "hotspot_72": [
+        22,
+        54
+      ],
+      "sha256": "968d8fa53ef1d69a524b36bd54b8e9f6997fea8beac57e67ffb78971789d2841"
+    },
+    {
+      "group": "extra",
+      "role": "吸管",
+      "file": "eyedropper.cur",
+      "alpha_area_72": 1161.27,
+      "bbox_72": [
+        13,
+        12,
+        55,
+        62
+      ],
+      "hotspot_72": [
+        13,
+        15
+      ],
+      "sha256": "07d21cdc66d00fb625f5261de0983e27d3812c43dd823240962dcc6f62c559c3"
+    },
+    {
+      "group": "extra",
+      "role": "复制拖动",
+      "file": "copy.cur",
+      "alpha_area_72": 1161.35,
+      "bbox_72": [
+        15,
+        14,
+        56,
+        60
+      ],
+      "hotspot_72": [
+        15,
+        14
+      ],
+      "sha256": "8088801d405564553fc93b6f82972c09e52e7c1b2619068ceef8ad65276d2b3f"
+    },
+    {
+      "group": "extra",
+      "role": "选择行",
+      "file": "row-select.cur",
+      "alpha_area_72": 1160.49,
+      "bbox_72": [
+        5,
+        19,
+        67,
+        55
+      ],
+      "hotspot_72": [
+        66,
+        37
+      ],
+      "sha256": "323b235e7b2801d9ffbdd794015f0e1dd4aa1983f015d2c6a37696b76b2cc289"
+    },
+    {
+      "group": "extra",
+      "role": "选择列",
+      "file": "column-select.cur",
+      "alpha_area_72": 1158.97,
+      "bbox_72": [
+        20,
+        9,
+        54,
+        64
+      ],
+      "hotspot_72": [
+        32,
+        63
+      ],
+      "sha256": "f2aec21e39b132c959a9fa9cc0c8f1f382ffac3057b6e34c8ef3228428e4c2b2"
+    },
+    {
+      "group": "extra",
+      "role": "竖排文字",
+      "file": "vertical-text.cur",
+      "alpha_area_72": 1163.01,
+      "bbox_72": [
+        14,
+        12,
+        58,
+        55
+      ],
+      "hotspot_72": [
+        36,
+        46
+      ],
+      "sha256": "2421eae07cc0b4a3d0c4b19f72ad2dde5c33072f2046cf0a81e5f85761b5a848"
+    },
+    {
+      "group": "extra",
+      "role": "创建快捷方式",
+      "file": "alias-link.cur",
+      "alpha_area_72": 1159.45,
+      "bbox_72": [
+        10,
+        13,
+        64,
+        58
+      ],
+      "hotspot_72": [
+        11,
+        13
+      ],
+      "sha256": "d5e93d68e579ad80346065b5a8821087b0e303face0e16e81485c348d0a520a0"
+    },
+    {
+      "group": "extra",
+      "role": "向左自动滚动",
+      "file": "scroll-left.cur",
+      "alpha_area_72": 1159.71,
+      "bbox_72": [
+        10,
+        15,
+        60,
+        58
+      ],
+      "hotspot_72": [
+        37,
+        37
+      ],
+      "sha256": "5d9c6810b34d26b9a5b02453e27fdbf685dc341845b729c5ca0df7ac5effbb23"
+    },
+    {
+      "group": "extra",
+      "role": "向左上自动滚动",
+      "file": "scroll-northwest.cur",
+      "alpha_area_72": 1160.28,
+      "bbox_72": [
+        13,
+        13,
+        55,
+        60
+      ],
+      "hotspot_72": [
+        37,
+        37
+      ],
+      "sha256": "2b1b08f6849520e54d79096459258370205acba2947d5286303ffa714bcfcd0f"
+    },
+    {
+      "group": "extra",
+      "role": "向右上自动滚动",
+      "file": "scroll-northeast.cur",
+      "alpha_area_72": 1159.59,
+      "bbox_72": [
+        13,
+        12,
+        59,
+        60
+      ],
+      "hotspot_72": [
+        37,
+        37
+      ],
+      "sha256": "c4d5f9454b551a5cde35a8a1503284b09266a91b7f5e188c86bf3163bb8e7553"
+    },
+    {
+      "group": "extra",
+      "role": "向左下自动滚动",
+      "file": "scroll-southwest.cur",
+      "alpha_area_72": 1161.53,
+      "bbox_72": [
+        11,
+        15,
+        58,
+        60
+      ],
+      "hotspot_72": [
+        37,
+        37
+      ],
+      "sha256": "f6fc5c3ada11f4b8457c703c112544704b6137076f90301919216ce54700a243"
+    },
+    {
+      "group": "extra",
+      "role": "向右下自动滚动",
+      "file": "scroll-southeast.cur",
+      "alpha_area_72": 1159.11,
+      "bbox_72": [
+        12,
+        14,
+        58,
+        56
+      ],
+      "hotspot_72": [
+        37,
+        37
+      ],
+      "sha256": "53d448f0eb523a02f884a15824405952436bae6bff8f46df41aaee38a7b658a6"
+    }
+  ]
+}

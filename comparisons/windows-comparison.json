@@ -1,0 +1,365 @@
+[
+  {
+    "id": 32512,
+    "label": "正常选择",
+    "scope": "全局生效",
+    "current_label": "奶蛙方案",
+    "animated_original": false,
+    "hotspot": [
+      14,
+      14
+    ]
+  },
+  {
+    "id": 32651,
+    "label": "帮助选择",
+    "scope": "全局生效",
+    "current_label": "奶蛙方案",
+    "animated_original": false,
+    "hotspot": [
+      13,
+      13
+    ]
+  },
+  {
+    "id": 32650,
+    "label": "后台运行",
+    "scope": "全局生效",
+    "current_label": "奶蛙方案",
+    "animated_original": true,
+    "hotspot": [
+      26,
+      37
+    ]
+  },
+  {
+    "id": 32514,
+    "label": "忙碌",
+    "scope": "全局生效",
+    "current_label": "奶蛙方案",
+    "animated_original": true,
+    "hotspot": [
+      25,
+      38
+    ]
+  },
+  {
+    "id": 32515,
+    "label": "精确选择",
+    "scope": "全局生效",
+    "current_label": "奶蛙方案",
+    "animated_original": false,
+    "hotspot": [
+      36,
+      36
+    ]
+  },
+  {
+    "id": 32513,
+    "label": "文本选择",
+    "scope": "全局生效",
+    "current_label": "奶蛙方案",
+    "animated_original": false,
+    "hotspot": [
+      36,
+      36
+    ]
+  },
+  {
+    "id": 32631,
+    "label": "手写",
+    "scope": "全局生效",
+    "current_label": "奶蛙方案",
+    "animated_original": false,
+    "hotspot": [
+      11,
+      11
+    ]
+  },
+  {
+    "id": 32648,
+    "label": "不可用",
+    "scope": "全局生效",
+    "current_label": "奶蛙方案",
+    "animated_original": false,
+    "hotspot": [
+      35,
+      35
+    ]
+  },
+  {
+    "id": 32645,
+    "label": "垂直调整",
+    "scope": "全局生效",
+    "current_label": "奶蛙方案",
+    "animated_original": false,
+    "hotspot": [
+      36,
+      36
+    ]
+  },
+  {
+    "id": 32644,
+    "label": "水平调整",
+    "scope": "全局生效",
+    "current_label": "奶蛙方案",
+    "animated_original": false,
+    "hotspot": [
+      36,
+      36
+    ]
+  },
+  {
+    "id": 32642,
+    "label": "对角调整 ↘",
+    "scope": "全局生效",
+    "current_label": "奶蛙方案",
+    "animated_original": false,
+    "hotspot": [
+      36,
+      36
+    ]
+  },
+  {
+    "id": 32643,
+    "label": "对角调整 ↗",
+    "scope": "全局生效",
+    "current_label": "奶蛙方案",
+    "animated_original": false,
+    "hotspot": [
+      36,
+      36
+    ]
+  },
+  {
+    "id": 32646,
+    "label": "移动",
+    "scope": "全局生效",
+    "current_label": "奶蛙方案",
+    "animated_original": false,
+    "hotspot": [
+      36,
+      36
+    ]
+  },
+  {
+    "id": 32516,
+    "label": "候选选择",
+    "scope": "全局生效",
+    "current_label": "奶蛙方案",
+    "animated_original": false,
+    "hotspot": [
+      36,
+      5
+    ]
+  },
+  {
+    "id": 32649,
+    "label": "链接选择",
+    "scope": "全局生效",
+    "current_label": "奶蛙方案",
+    "animated_original": false,
+    "hotspot": [
+      12,
+      12
+    ]
+  },
+  {
+    "id": 32671,
+    "label": "位置选择",
+    "scope": "全局生效",
+    "current_label": "奶蛙方案",
+    "animated_original": false,
+    "hotspot": [
+      35,
+      57
+    ]
+  },
+  {
+    "id": 32672,
+    "label": "个人选择",
+    "scope": "全局生效",
+    "current_label": "奶蛙方案",
+    "animated_original": false,
+    "hotspot": [
+      36,
+      36
+    ]
+  },
+  {
+    "id": 32652,
+    "label": "上下滚动",
+    "section": "system",
+    "scope": "指定程序",
+    "file": "vertical_resize.cur",
+    "current_label": "奶蛙扩展"
+  },
+  {
+    "id": 32653,
+    "label": "左右滚动",
+    "section": "system",
+    "scope": "指定程序",
+    "file": "horizontal_resize.cur",
+    "current_label": "奶蛙扩展"
+  },
+  {
+    "id": 32654,
+    "label": "四向滚动",
+    "section": "system",
+    "scope": "指定程序",
+    "file": "office-move.cur",
+    "current_label": "奶蛙扩展"
+  },
+  {
+    "id": 32655,
+    "label": "向上滚动",
+    "section": "system",
+    "scope": "指定程序",
+    "file": "alternate_select.cur",
+    "current_label": "奶蛙扩展"
+  },
+  {
+    "id": 32656,
+    "label": "向下滚动",
+    "section": "system",
+    "scope": "指定程序",
+    "file": "column-select.cur",
+    "current_label": "奶蛙扩展"
+  },
+  {
+    "id": 32657,
+    "label": "向左滚动",
+    "section": "system",
+    "scope": "指定程序",
+    "file": "scroll-left.cur",
+    "current_label": "奶蛙扩展"
+  },
+  {
+    "id": 32658,
+    "label": "向右滚动",
+    "section": "system",
+    "scope": "指定程序",
+    "file": "row-select.cur",
+    "current_label": "奶蛙扩展"
+  },
+  {
+    "id": 32659,
+    "label": "向左上滚动",
+    "section": "system",
+    "scope": "指定程序",
+    "file": "scroll-northwest.cur",
+    "current_label": "奶蛙扩展"
+  },
+  {
+    "id": 32660,
+    "label": "向右上滚动",
+    "section": "system",
+    "scope": "指定程序",
+    "file": "scroll-northeast.cur",
+    "current_label": "奶蛙扩展"
+  },
+  {
+    "id": 32661,
+    "label": "向左下滚动",
+    "section": "system",
+    "scope": "指定程序",
+    "file": "scroll-southwest.cur",
+    "current_label": "奶蛙扩展"
+  },
+  {
+    "id": 32662,
+    "label": "向右下滚动",
+    "section": "system",
+    "scope": "指定程序",
+    "file": "scroll-southeast.cur",
+    "current_label": "奶蛙扩展"
+  },
+  {
+    "id": 32663,
+    "label": "光盘箭头（旧）",
+    "section": "system",
+    "scope": "尚未替换",
+    "file": null,
+    "current_label": "原样保留"
+  },
+  {
+    "id": 50114,
+    "label": "可以抓取",
+    "section": "browser",
+    "scope": "指定程序",
+    "file": "move.cur",
+    "current_label": "奶蛙扩展"
+  },
+  {
+    "id": 50115,
+    "label": "正在抓取",
+    "section": "browser",
+    "scope": "指定程序",
+    "file": "grabbing.cur",
+    "current_label": "奶蛙扩展"
+  },
+  {
+    "id": 50129,
+    "label": "放大",
+    "section": "browser",
+    "scope": "指定程序",
+    "file": "zoom-in.cur",
+    "current_label": "奶蛙扩展"
+  },
+  {
+    "id": 50130,
+    "label": "缩小",
+    "section": "browser",
+    "scope": "指定程序",
+    "file": "zoom-out.cur",
+    "current_label": "奶蛙扩展"
+  },
+  {
+    "id": 50113,
+    "label": "复制拖动",
+    "section": "browser",
+    "scope": "指定程序",
+    "file": "copy.cur",
+    "current_label": "奶蛙扩展"
+  },
+  {
+    "id": 50110,
+    "label": "创建快捷方式",
+    "section": "browser",
+    "scope": "指定程序",
+    "file": "alias-link.cur",
+    "current_label": "奶蛙扩展"
+  },
+  {
+    "id": 50111,
+    "label": "单元格选择",
+    "section": "browser",
+    "scope": "指定程序",
+    "file": "precision_select.cur",
+    "current_label": "奶蛙扩展"
+  },
+  {
+    "id": 50112,
+    "label": "列宽调整",
+    "section": "browser",
+    "scope": "指定程序",
+    "file": "horizontal_resize.cur",
+    "current_label": "奶蛙扩展"
+  },
+  {
+    "id": 50127,
+    "label": "行高调整",
+    "section": "browser",
+    "scope": "指定程序",
+    "file": "vertical_resize.cur",
+    "current_label": "奶蛙扩展"
+  },
+  {
+    "id": 50128,
+    "label": "竖排文字",
+    "section": "browser",
+    "scope": "指定程序",
+    "file": "vertical-text.cur",
+    "current_label": "奶蛙扩展"
+  }
+]

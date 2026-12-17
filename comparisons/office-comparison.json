@@ -1,0 +1,335 @@
+[
+  {
+    "id": 2014,
+    "replaced": true,
+    "file": "normal_select.cur",
+    "label": "普通选择",
+    "image_difference": 0.0
+  },
+  {
+    "id": 2015,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2016,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2017,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2018,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2019,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2020,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2021,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2022,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2023,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2024,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2025,
+    "replaced": true,
+    "file": "copy.cur",
+    "label": "复制拖动",
+    "image_difference": 0.0
+  },
+  {
+    "id": 2026,
+    "replaced": true,
+    "file": "unavailable.cur",
+    "label": "不可用",
+    "image_difference": 0.0
+  },
+  {
+    "id": 2027,
+    "replaced": true,
+    "file": "format-painter.cur",
+    "label": "格式刷",
+    "image_difference": 0.0
+  },
+  {
+    "id": 2028,
+    "replaced": true,
+    "file": "format-painter.cur",
+    "label": "格式刷",
+    "image_difference": 0.0
+  },
+  {
+    "id": 2029,
+    "replaced": true,
+    "file": "format-painter.cur",
+    "label": "格式刷",
+    "image_difference": 0.0
+  },
+  {
+    "id": 2030,
+    "replaced": true,
+    "file": "office-rotate.cur",
+    "label": "旋转对象",
+    "image_difference": 0.0
+  },
+  {
+    "id": 2031,
+    "replaced": true,
+    "file": "office-rotate.cur",
+    "label": "旋转对象",
+    "image_difference": 0.0
+  },
+  {
+    "id": 2032,
+    "replaced": true,
+    "file": "office-rotate.cur",
+    "label": "旋转对象",
+    "image_difference": 0.0
+  },
+  {
+    "id": 2033,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2034,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2035,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2036,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2037,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2038,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2039,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2041,
+    "replaced": true,
+    "file": "eraser.cur",
+    "label": "橡皮擦",
+    "image_difference": 0.0
+  },
+  {
+    "id": 2042,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2043,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2044,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2045,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2046,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2047,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2048,
+    "replaced": true,
+    "file": "office-move.cur",
+    "label": "移动对象",
+    "image_difference": 0.0
+  },
+  {
+    "id": 2049,
+    "replaced": true,
+    "file": "office-move.cur",
+    "label": "移动对象",
+    "image_difference": 0.0
+  },
+  {
+    "id": 2050,
+    "replaced": true,
+    "file": "office-move.cur",
+    "label": "移动对象",
+    "image_difference": 0.0
+  },
+  {
+    "id": 2051,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2052,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2053,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2054,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2055,
+    "replaced": true,
+    "file": "eraser.cur",
+    "label": "橡皮擦",
+    "image_difference": 0.0
+  },
+  {
+    "id": 2056,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2057,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2058,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2059,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2060,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2061,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2062,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2063,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2064,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2065,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  },
+  {
+    "id": 2066,
+    "replaced": true,
+    "file": "eyedropper.cur",
+    "label": "吸管",
+    "image_difference": 0.0
+  },
+  {
+    "id": 2067,
+    "replaced": false,
+    "file": null,
+    "label": "原样保留"
+  }
+]

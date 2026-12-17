@@ -1,0 +1,650 @@
+[
+  {
+    "name": "移动对象",
+    "file": "office-move.cur",
+    "generated_image": "generated/office-move.png",
+    "master": "masters/office-move.png",
+    "click_location": "小箭头尖端",
+    "generated_image_size": [
+      1254,
+      1254
+    ],
+    "generated_image_hotspot": [
+      489,
+      505
+    ],
+    "hotspot_1024": [
+      411.91,
+      423.45
+    ],
+    "hotspot_72": [
+      29,
+      30
+    ],
+    "proportional_scale": 0.884107,
+    "visible_alpha_area_72": 1159.22,
+    "frames": [
+      32,
+      48,
+      64,
+      72,
+      96,
+      128,
+      256
+    ],
+    "image_prompt": "奶蛙抱着四向箭头与鼠标箭头",
+    "style_prompt": "参考原套装奶蛙，黄色圆润身体、米色肚皮、绿色眼圈、柔和的三维玩具质感、透明背景。"
+  },
+  {
+    "name": "正在抓取",
+    "file": "grabbing.cur",
+    "generated_image": "generated/grabbing.png",
+    "master": "masters/grabbing.png",
+    "click_location": "拳头中心",
+    "generated_image_size": [
+      1254,
+      1254
+    ],
+    "generated_image_hotspot": [
+      400,
+      460
+    ],
+    "hotspot_1024": [
+      319.39,
+      370.3
+    ],
+    "hotspot_72": [
+      22,
+      26
+    ],
+    "proportional_scale": 1.039242,
+    "visible_alpha_area_72": 1160.11,
+    "frames": [
+      32,
+      48,
+      64,
+      72,
+      96,
+      128,
+      256
+    ],
+    "image_prompt": "保持原套装伸手姿势，将前方手掌自然握拳",
+    "style_prompt": "参考原套装奶蛙，黄色圆润身体、米色肚皮、绿色眼圈、柔和的三维玩具质感、透明背景。"
+  },
+  {
+    "name": "放大",
+    "file": "zoom-in.cur",
+    "generated_image": "generated/zoom-in.png",
+    "master": "masters/zoom-in.png",
+    "click_location": "放大镜中心",
+    "generated_image_size": [
+      1254,
+      1254
+    ],
+    "generated_image_hotspot": [
+      393,
+      332
+    ],
+    "hotspot_1024": [
+      344.43,
+      300.75
+    ],
+    "hotspot_72": [
+      24,
+      21
+    ],
+    "proportional_scale": 0.877373,
+    "visible_alpha_area_72": 1159.34,
+    "frames": [
+      32,
+      48,
+      64,
+      72,
+      96,
+      128,
+      256
+    ],
+    "image_prompt": "奶蛙拿着有加号的放大镜",
+    "style_prompt": "参考原套装奶蛙，黄色圆润身体、米色肚皮、绿色眼圈、柔和的三维玩具质感、透明背景。"
+  },
+  {
+    "name": "缩小",
+    "file": "zoom-out.cur",
+    "generated_image": "generated/zoom-out.png",
+    "master": "masters/zoom-out.png",
+    "click_location": "放大镜中心",
+    "generated_image_size": [
+      1254,
+      1254
+    ],
+    "generated_image_hotspot": [
+      426,
+      352
+    ],
+    "hotspot_1024": [
+      377.02,
+      327.51
+    ],
+    "hotspot_72": [
+      27,
+      23
+    ],
+    "proportional_scale": 0.818975,
+    "visible_alpha_area_72": 1161.75,
+    "frames": [
+      32,
+      48,
+      64,
+      72,
+      96,
+      128,
+      256
+    ],
+    "image_prompt": "奶蛙拿着有减号的放大镜",
+    "style_prompt": "参考原套装奶蛙，黄色圆润身体、米色肚皮、绿色眼圈、柔和的三维玩具质感、透明背景。"
+  },
+  {
+    "name": "旋转对象",
+    "file": "office-rotate.cur",
+    "generated_image": "generated/office-rotate.png",
+    "master": "masters/office-rotate.png",
+    "click_location": "旋转箭头尖端",
+    "generated_image_size": [
+      1254,
+      1254
+    ],
+    "generated_image_hotspot": [
+      1054,
+      361
+    ],
+    "hotspot_1024": [
+      787.81,
+      340.18
+    ],
+    "hotspot_72": [
+      55,
+      24
+    ],
+    "proportional_scale": 0.79107,
+    "visible_alpha_area_72": 1160.2,
+    "frames": [
+      32,
+      48,
+      64,
+      72,
+      96,
+      128,
+      256
+    ],
+    "image_prompt": "奶蛙倒立并用手推动旋转箭头",
+    "style_prompt": "参考原套装奶蛙，黄色圆润身体、米色肚皮、绿色眼圈、柔和的三维玩具质感、透明背景。"
+  },
+  {
+    "name": "格式刷",
+    "file": "format-painter.cur",
+    "generated_image": "generated/format-painter.png",
+    "master": "masters/format-painter.png",
+    "click_location": "画笔尖端",
+    "generated_image_size": [
+      1254,
+      1254
+    ],
+    "generated_image_hotspot": [
+      183,
+      110
+    ],
+    "hotspot_1024": [
+      206.79,
+      156.61
+    ],
+    "hotspot_72": [
+      15,
+      11
+    ],
+    "proportional_scale": 0.84182,
+    "visible_alpha_area_72": 1160.49,
+    "frames": [
+      32,
+      48,
+      64,
+      72,
+      96,
+      128,
+      256
+    ],
+    "image_prompt": "奶蛙抱着朝左上角的格式刷",
+    "style_prompt": "参考原套装奶蛙，黄色圆润身体、米色肚皮、绿色眼圈、柔和的三维玩具质感、透明背景。"
+  },
+  {
+    "name": "橡皮擦",
+    "file": "eraser.cur",
+    "generated_image": "generated/eraser.png",
+    "master": "masters/eraser.png",
+    "click_location": "橡皮擦左下角",
+    "generated_image_size": [
+      1254,
+      1254
+    ],
+    "generated_image_hotspot": [
+      324,
+      1017
+    ],
+    "hotspot_1024": [
+      314.35,
+      766.4
+    ],
+    "hotspot_72": [
+      22,
+      54
+    ],
+    "proportional_scale": 0.799035,
+    "visible_alpha_area_72": 1159.7,
+    "frames": [
+      32,
+      48,
+      64,
+      72,
+      96,
+      128,
+      256
+    ],
+    "image_prompt": "奶蛙抱着斜向的黑白橡皮擦",
+    "style_prompt": "参考原套装奶蛙，黄色圆润身体、米色肚皮、绿色眼圈、柔和的三维玩具质感、透明背景。"
+  },
+  {
+    "name": "吸管",
+    "file": "eyedropper.cur",
+    "generated_image": "generated/eyedropper.png",
+    "master": "masters/eyedropper.png",
+    "click_location": "吸管尖端",
+    "generated_image_size": [
+      1254,
+      1254
+    ],
+    "generated_image_hotspot": [
+      185,
+      220
+    ],
+    "hotspot_1024": [
+      179.97,
+      206.26
+    ],
+    "hotspot_72": [
+      13,
+      15
+    ],
+    "proportional_scale": 0.91992,
+    "visible_alpha_area_72": 1161.27,
+    "frames": [
+      32,
+      48,
+      64,
+      72,
+      96,
+      128,
+      256
+    ],
+    "image_prompt": "奶蛙抱着朝左上角的取色吸管",
+    "style_prompt": "参考原套装奶蛙，黄色圆润身体、米色肚皮、绿色眼圈、柔和的三维玩具质感、透明背景。"
+  },
+  {
+    "name": "复制拖动",
+    "file": "copy.cur",
+    "generated_image": "generated/copy.png",
+    "master": "masters/copy.png",
+    "click_location": "鼠标箭头尖端",
+    "generated_image_size": [
+      1254,
+      1254
+    ],
+    "generated_image_hotspot": [
+      220,
+      198
+    ],
+    "hotspot_1024": [
+      219.89,
+      204.11
+    ],
+    "hotspot_72": [
+      15,
+      14
+    ],
+    "proportional_scale": 0.878454,
+    "visible_alpha_area_72": 1161.35,
+    "frames": [
+      32,
+      48,
+      64,
+      72,
+      96,
+      128,
+      256
+    ],
+    "image_prompt": "奶蛙抱着带加号的鼠标箭头",
+    "style_prompt": "参考原套装奶蛙，黄色圆润身体、米色肚皮、绿色眼圈、柔和的三维玩具质感、透明背景。"
+  },
+  {
+    "name": "选择行",
+    "file": "row-select.cur",
+    "generated_image": "generated/row-select.png",
+    "master": "masters/row-select.png",
+    "click_location": "右箭头尖端",
+    "generated_image_size": [
+      1254,
+      1254
+    ],
+    "generated_image_hotspot": [
+      1190,
+      651
+    ],
+    "hotspot_1024": [
+      945.65,
+      530.01
+    ],
+    "hotspot_72": [
+      66,
+      37
+    ],
+    "proportional_scale": 0.944198,
+    "visible_alpha_area_72": 1160.49,
+    "frames": [
+      32,
+      48,
+      64,
+      72,
+      96,
+      128,
+      256
+    ],
+    "image_prompt": "奶蛙侧身推着指向右方的箭头",
+    "style_prompt": "参考原套装奶蛙，黄色圆润身体、米色肚皮、绿色眼圈、柔和的三维玩具质感、透明背景。"
+  },
+  {
+    "name": "选择列",
+    "file": "column-select.cur",
+    "generated_image": "generated/column-select.png",
+    "master": "masters/column-select.png",
+    "click_location": "下箭头尖端",
+    "generated_image_size": [
+      1254,
+      1254
+    ],
+    "generated_image_hotspot": [
+      560,
+      1072
+    ],
+    "hotspot_1024": [
+      453.23,
+      902.35
+    ],
+    "hotspot_72": [
+      32,
+      63
+    ],
+    "proportional_scale": 1.074692,
+    "visible_alpha_area_72": 1158.97,
+    "frames": [
+      32,
+      48,
+      64,
+      72,
+      96,
+      128,
+      256
+    ],
+    "image_prompt": "奶蛙抱着向下的箭头",
+    "style_prompt": "参考原套装奶蛙，黄色圆润身体、米色肚皮、绿色眼圈、柔和的三维玩具质感、透明背景。"
+  },
+  {
+    "name": "竖排文字",
+    "file": "vertical-text.cur",
+    "generated_image": "generated/vertical-text.png",
+    "master": "masters/vertical-text.png",
+    "click_location": "横向文字光标中心",
+    "generated_image_size": [
+      1254,
+      1254
+    ],
+    "generated_image_hotspot": [
+      628,
+      812
+    ],
+    "hotspot_1024": [
+      512.74,
+      648.32
+    ],
+    "hotspot_72": [
+      36,
+      46
+    ],
+    "proportional_scale": 0.901856,
+    "visible_alpha_area_72": 1163.01,
+    "frames": [
+      32,
+      48,
+      64,
+      72,
+      96,
+      128,
+      256
+    ],
+    "image_prompt": "奶蛙侧躺在横向文字光标上",
+    "style_prompt": "参考原套装奶蛙，黄色圆润身体、米色肚皮、绿色眼圈、柔和的三维玩具质感、透明背景。"
+  },
+  {
+    "name": "创建快捷方式",
+    "file": "alias-link.cur",
+    "generated_image": "generated/alias-link.png",
+    "master": "masters/alias-link.png",
+    "click_location": "鼠标箭头尖端",
+    "generated_image_size": [
+      1254,
+      1254
+    ],
+    "generated_image_hotspot": [
+      180,
+      216
+    ],
+    "hotspot_1024": [
+      150.41,
+      179.49
+    ],
+    "hotspot_72": [
+      11,
+      13
+    ],
+    "proportional_scale": 0.989734,
+    "visible_alpha_area_72": 1159.45,
+    "frames": [
+      32,
+      48,
+      64,
+      72,
+      96,
+      128,
+      256
+    ],
+    "image_prompt": "奶蛙跃起抱着带快捷方式标记的箭头",
+    "style_prompt": "参考原套装奶蛙，黄色圆润身体、米色肚皮、绿色眼圈、柔和的三维玩具质感、透明背景。"
+  },
+  {
+    "name": "向左自动滚动",
+    "file": "scroll-left.cur",
+    "generated_image": "generated/scroll-left.png",
+    "master": "masters/scroll-left.png",
+    "click_location": "自动滚动中心",
+    "generated_image_size": [
+      1254,
+      1254
+    ],
+    "generated_image_hotspot": [
+      640,
+      640
+    ],
+    "hotspot_1024": [
+      521.19,
+      521.19
+    ],
+    "hotspot_72": [
+      37,
+      37
+    ],
+    "proportional_scale": 0.91348,
+    "visible_alpha_area_72": 1159.71,
+    "frames": [
+      32,
+      48,
+      64,
+      72,
+      96,
+      128,
+      256
+    ],
+    "image_prompt": "奶蛙蹲着扶住向左的箭头",
+    "style_prompt": "参考原套装奶蛙，黄色圆润身体、米色肚皮、绿色眼圈、柔和的三维玩具质感、透明背景。"
+  },
+  {
+    "name": "向左上自动滚动",
+    "file": "scroll-northwest.cur",
+    "generated_image": "generated/scroll-northwest.png",
+    "master": "masters/scroll-northwest.png",
+    "click_location": "自动滚动中心",
+    "generated_image_size": [
+      1254,
+      1254
+    ],
+    "generated_image_hotspot": [
+      640,
+      640
+    ],
+    "hotspot_1024": [
+      521.67,
+      521.67
+    ],
+    "hotspot_72": [
+      37,
+      37
+    ],
+    "proportional_scale": 0.957929,
+    "visible_alpha_area_72": 1160.28,
+    "frames": [
+      32,
+      48,
+      64,
+      72,
+      96,
+      128,
+      256
+    ],
+    "image_prompt": "奶蛙抱住指向左上方的箭头",
+    "style_prompt": "参考原套装奶蛙，黄色圆润身体、米色肚皮、绿色眼圈、柔和的三维玩具质感、透明背景。"
+  },
+  {
+    "name": "向右上自动滚动",
+    "file": "scroll-northeast.cur",
+    "generated_image": "generated/scroll-northeast.png",
+    "master": "masters/scroll-northeast.png",
+    "click_location": "自动滚动中心",
+    "generated_image_size": [
+      1254,
+      1254
+    ],
+    "generated_image_hotspot": [
+      640,
+      640
+    ],
+    "hotspot_1024": [
+      521.56,
+      521.56
+    ],
+    "hotspot_72": [
+      37,
+      37
+    ],
+    "proportional_scale": 0.900769,
+    "visible_alpha_area_72": 1159.59,
+    "frames": [
+      32,
+      48,
+      64,
+      72,
+      96,
+      128,
+      256
+    ],
+    "image_prompt": "奶蛙攀着指向右上方的箭头",
+    "style_prompt": "参考原套装奶蛙，黄色圆润身体、米色肚皮、绿色眼圈、柔和的三维玩具质感、透明背景。"
+  },
+  {
+    "name": "向左下自动滚动",
+    "file": "scroll-southwest.cur",
+    "generated_image": "generated/scroll-southwest.png",
+    "master": "masters/scroll-southwest.png",
+    "click_location": "自动滚动中心",
+    "generated_image_size": [
+      1254,
+      1254
+    ],
+    "generated_image_hotspot": [
+      640,
+      640
+    ],
+    "hotspot_1024": [
+      521.74,
+      521.74
+    ],
+    "hotspot_72": [
+      37,
+      37
+    ],
+    "proportional_scale": 0.917545,
+    "visible_alpha_area_72": 1161.53,
+    "frames": [
+      32,
+      48,
+      64,
+      72,
+      96,
+      128,
+      256
+    ],
+    "image_prompt": "奶蛙趴在指向左下方的箭头上",
+    "style_prompt": "参考原套装奶蛙，黄色圆润身体、米色肚皮、绿色眼圈、柔和的三维玩具质感、透明背景。"
+  },
+  {
+    "name": "向右下自动滚动",
+    "file": "scroll-southeast.cur",
+    "generated_image": "generated/scroll-southeast.png",
+    "master": "masters/scroll-southeast.png",
+    "click_location": "自动滚动中心",
+    "generated_image_size": [
+      1254,
+      1254
+    ],
+    "generated_image_hotspot": [
+      640,
+      640
+    ],
+    "hotspot_1024": [
+      520.9,
+      520.9
+    ],
+    "hotspot_72": [
+      37,
+      37
+    ],
+    "proportional_scale": 0.886011,
+    "visible_alpha_area_72": 1159.11,
+    "frames": [
+      32,
+      48,
+      64,
+      72,
+      96,
+      128,
+      256
+    ],
+    "image_prompt": "奶蛙抱着指向右下方的箭头",
+    "style_prompt": "参考原套装奶蛙，黄色圆润身体、米色肚皮、绿色眼圈、柔和的三维玩具质感、透明背景。"
+  }
+]

@@ -1,0 +1,85 @@
+{
+  "dllSha256": "e5f6b8edbebd61eb5c0a8b2690eacb2ecb43096763f07ba4482094abe7ea682b",
+  "files": [
+    {
+      "path": "cursors/office-move.cur",
+      "sha256": "e89cecb8a6f91cb9d25de32f3af0dfc64e9b2f2471c682874cace5527dcaf906"
+    },
+    {
+      "path": "cursors/grabbing.cur",
+      "sha256": "dcea2a1a0e2844c7aa36fcc0b53f80a6f073a1161f62f896528b02834f74b50d"
+    },
+    {
+      "path": "cursors/zoom-in.cur",
+      "sha256": "b8e342f1631612d2177ae0b44022973f89fe027b719eeabe1b7ac10efba364b0"
+    },
+    {
+      "path": "cursors/zoom-out.cur",
+      "sha256": "c59ad92c8a3da8570b14a88031505a493771dd36b99533da1200ce7782a0163a"
+    },
+    {
+      "path": "cursors/office-rotate.cur",
+      "sha256": "5ccb61f2be1fea640c65693dec0279999cb678114bebb247933556713dc86146"
+    },
+    {
+      "path": "cursors/format-painter.cur",
+      "sha256": "c7629686c498a7daed4501cb1954389c3f15972d683529546aeb6abc8e1fbc5e"
+    },
+    {
+      "path": "cursors/eraser.cur",
+      "sha256": "968d8fa53ef1d69a524b36bd54b8e9f6997fea8beac57e67ffb78971789d2841"
+    },
+    {
+      "path": "cursors/eyedropper.cur",
+      "sha256": "07d21cdc66d00fb625f5261de0983e27d3812c43dd823240962dcc6f62c559c3"
+    },
+    {
+      "path": "cursors/copy.cur",
+      "sha256": "8088801d405564553fc93b6f82972c09e52e7c1b2619068ceef8ad65276d2b3f"
+    },
+    {
+      "path": "cursors/row-select.cur",
+      "sha256": "323b235e7b2801d9ffbdd794015f0e1dd4aa1983f015d2c6a37696b76b2cc289"
+    },
+    {
+      "path": "cursors/column-select.cur",
+      "sha256": "f2aec21e39b132c959a9fa9cc0c8f1f382ffac3057b6e34c8ef3228428e4c2b2"
+    },
+    {
+      "path": "cursors/vertical-text.cur",
+      "sha256": "2421eae07cc0b4a3d0c4b19f72ad2dde5c33072f2046cf0a81e5f85761b5a848"
+    },
+    {
+      "path": "cursors/alias-link.cur",
+      "sha256": "d5e93d68e579ad80346065b5a8821087b0e303face0e16e81485c348d0a520a0"
+    },
+    {
+      "path": "cursors/scroll-left.cur",
+      "sha256": "5d9c6810b34d26b9a5b02453e27fdbf685dc341845b729c5ca0df7ac5effbb23"
+    },
+    {
+      "path": "cursors/scroll-northwest.cur",
+      "sha256": "2b1b08f6849520e54d79096459258370205acba2947d5286303ffa714bcfcd0f"
+    },
+    {
+      "path": "cursors/scroll-northeast.cur",
+      "sha256": "c4d5f9454b551a5cde35a8a1503284b09266a91b7f5e188c86bf3163bb8e7553"
+    },
+    {
+      "path": "cursors/scroll-southwest.cur",
+      "sha256": "f6fc5c3ada11f4b8457c703c112544704b6137076f90301919216ce54700a243"
+    },
+    {
+      "path": "cursors/scroll-southeast.cur",
+      "sha256": "53d448f0eb523a02f884a15824405952436bae6bff8f46df41aaee38a7b658a6"
+    },
+    {
+      "path": "bin/NaiwaCursorAppKeeper.exe",
+      "sha256": "7216e78c7303954be8f1f5862c4f230d2992cc6e7cbb5464ff675d703ba70572"
+    },
+    {
+      "path": "bin/NaiwaAppHook64.dll",
+      "sha256": "e5f6b8edbebd61eb5c0a8b2690eacb2ecb43096763f07ba4482094abe7ea682b"
+    }
+  ]
+}
