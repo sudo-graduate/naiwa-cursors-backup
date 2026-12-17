@@ -41,7 +41,8 @@ bool IsAllowedProcess(DWORD pid) {
             base = base ? base + 1 : filename;
             constexpr const wchar_t* names[] = {
                 L"POWERPNT.EXE", L"WINWORD.EXE", L"EXCEL.EXE", L"OUTLOOK.EXE",
-                L"chrome.exe", L"msedge.exe"
+                L"chrome.exe", L"msedge.exe",
+                L"Weixin.exe", L"WeChat.exe", L"WeChatAppEx.exe"
             };
             if (g_testProcess) allowed = true;
             for (const wchar_t* name : names)

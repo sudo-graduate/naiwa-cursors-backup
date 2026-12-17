@@ -646,5 +646,113 @@
     ],
     "image_prompt": "奶蛙抱着指向右下方的箭头",
     "style_prompt": "参考原套装奶蛙，黄色圆润身体、米色肚皮、绿色眼圈、柔和的三维玩具质感、透明背景。"
+  },
+  {
+    "name": "选择单元格",
+    "file": "cell-select.cur",
+    "generated_image": "generated/cell-select.png",
+    "master": "masters/cell-select.png",
+    "click_location": "右上箭头尖端",
+    "generated_image_size": [
+      1254,
+      1254
+    ],
+    "generated_image_hotspot": [
+      960,
+      224
+    ],
+    "hotspot_1024": [
+      836.0,
+      171.0
+    ],
+    "hotspot_72": [
+      59,
+      12
+    ],
+    "proportional_scale": 0.900769,
+    "visible_alpha_area_72": 1159.59,
+    "frames": [
+      32,
+      48,
+      64,
+      72,
+      96,
+      128,
+      256
+    ],
+    "image_prompt": "复用向右上箭头奶蛙图案，将点击落点校准到右上箭头尖端，用于 Word 表格选择单元格",
+    "style_prompt": "参考原套装奶蛙，黄色圆润身体、米色肚皮、绿色眼圈、柔和的三维玩具质感、透明背景。"
+  },
+  {
+    "name": "隐藏页面空白",
+    "file": "word-hide-whitespace.cur",
+    "generated_image": "generated/word-hide-whitespace.png",
+    "master": "masters/word-hide-whitespace.png",
+    "click_location": "双页边横杠中心",
+    "generated_image_size": [
+      1024,
+      1024
+    ],
+    "generated_image_hotspot": [
+      393,
+      510
+    ],
+    "hotspot_1024": [
+      392.63,
+      510.06
+    ],
+    "hotspot_72": [
+      28,
+      36
+    ],
+    "proportional_scale": 0.924819,
+    "visible_alpha_area_72": 1159.25,
+    "frames": [
+      32,
+      48,
+      64,
+      72,
+      96,
+      128,
+      256
+    ],
+    "image_prompt": "奶蛙用力把上下两个向内箭头挤压到中间双页边横杠（Word 隐藏页面空白）",
+    "style_prompt": "参考原套装奶蛙，黄色圆润身体、米色肚皮、绿色眼圈、柔和的三维玩具质感、透明背景。"
+  },
+  {
+    "name": "显示页面空白",
+    "file": "word-show-whitespace.cur",
+    "generated_image": "generated/word-show-whitespace.png",
+    "master": "masters/word-show-whitespace.png",
+    "click_location": "双页边横杠中心",
+    "generated_image_size": [
+      1024,
+      1024
+    ],
+    "generated_image_hotspot": [
+      401,
+      511
+    ],
+    "hotspot_1024": [
+      400.63,
+      510.88
+    ],
+    "hotspot_72": [
+      28,
+      36
+    ],
+    "proportional_scale": 0.936852,
+    "visible_alpha_area_72": 1159.82,
+    "frames": [
+      32,
+      48,
+      64,
+      72,
+      96,
+      128,
+      256
+    ],
+    "image_prompt": "奶蛙开心地把上下两个向外箭头从中间双页边横杠撑开（Word 显示页面空白）",
+    "style_prompt": "参考原套装奶蛙，黄色圆润身体、米色肚皮、绿色眼圈、柔和的三维玩具质感、透明背景。"
   }
 ]

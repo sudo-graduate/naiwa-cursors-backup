@@ -1,7 +1,10 @@
 {
-  "adjusted": [
-    "grabbing.cur",
-    "column-select.cur"
+  "total": 38,
+  "system_count": 17,
+  "extra_count": 21,
+  "extra_alpha_area_range": [
+    1158.97,
+    1163.01
   ],
   "items": [
     {
@@ -598,6 +601,57 @@
         37
       ],
       "sha256": "53d448f0eb523a02f884a15824405952436bae6bff8f46df41aaee38a7b658a6"
+    },
+    {
+      "group": "extra",
+      "role": "选择单元格",
+      "file": "cell-select.cur",
+      "alpha_area_72": 1159.59,
+      "bbox_72": [
+        13,
+        12,
+        59,
+        60
+      ],
+      "hotspot_72": [
+        59,
+        12
+      ],
+      "sha256": "78897d96dda262cf2ee0366cdf1419e42b49728827611e623ac13f907350b1c5"
+    },
+    {
+      "group": "extra",
+      "role": "隐藏页面空白",
+      "file": "word-hide-whitespace.cur",
+      "alpha_area_72": 1159.25,
+      "bbox_72": [
+        16,
+        9,
+        56,
+        63
+      ],
+      "hotspot_72": [
+        28,
+        36
+      ],
+      "sha256": "94199795c8447d6d6d5244b1fd07ea477271424e1dbfa4c235a8324b01fea90e"
+    },
+    {
+      "group": "extra",
+      "role": "显示页面空白",
+      "file": "word-show-whitespace.cur",
+      "alpha_area_72": 1159.82,
+      "bbox_72": [
+        18,
+        4,
+        54,
+        68
+      ],
+      "hotspot_72": [
+        28,
+        36
+      ],
+      "sha256": "5c88e1b5a64d1daba2f8540e4ccc9862d5bb777c8c83ec8cb4d175a7bd0a1191"
     }
   ]
 }

@@ -21,7 +21,7 @@ $taskName = 'NaiwaCursors - Extra App Cursors'
 $identity = [System.Security.Principal.WindowsIdentity]::GetCurrent()
 $activeScheme = (Get-Item -LiteralPath 'HKCU:\Control Panel\Cursors').GetValue('')
 if ($activeScheme -ne 'NaiwaCursors') { throw 'Restore the NaiwaCursors scheme before adding its app cursors.' }
-if (@($manifest.files).Count -ne 20) { throw 'The extension must include 18 cursors and two program files.' }
+if (@($manifest.files).Count -ne 23) { throw 'The extension must include 21 cursors and two program files.' }
 
 $files = foreach ($item in $manifest.files) {
     if ($item.path -notmatch '^(cursors|bin)/[a-zA-Z0-9._-]+$') { throw 'Invalid package path.' }
@@ -42,7 +42,7 @@ if ($existing) {
         throw "An unrelated scheduled task already uses the name '$taskName'."
     }
 }
-if (-not $PSCmdlet.ShouldProcess($identity.Name, 'Install 18 extra cursors and the app cursor helper')) { return }
+if (-not $PSCmdlet.ShouldProcess($identity.Name, 'Install 21 extra cursors and the app cursor helper')) { return }
 
 $changes = @($files | Where-Object {
     -not (Test-Path -LiteralPath $_.Destination -PathType Leaf) -or
@@ -95,11 +95,11 @@ try {
         -MultipleInstances IgnoreNew -StartWhenAvailable -ExecutionTimeLimit ([TimeSpan]::Zero) `
         -RestartCount 3 -RestartInterval (New-TimeSpan -Minutes 1)
     $task = New-ScheduledTask -Action $action -Trigger $trigger -Principal $principal -Settings $settings `
-        -Description 'Adds Naiwa cursor images to recognized Office and browser cursor states while the NaiwaCursors scheme is active.'
+        -Description 'Adds Naiwa cursor images to recognized Office, browser, and WeChat cursor states while the NaiwaCursors scheme is active.'
     Register-ScheduledTask -TaskName $taskName -TaskPath '\' -InputObject $task -Force | Out-Null
     $registered = $true
     Start-ScheduledTask -TaskName $taskName -TaskPath '\'
-    Write-Output 'Installed 18 Naiwa app cursors and enabled the current-user logon helper.'
+    Write-Output 'Installed 21 Naiwa app cursors and enabled the current-user logon helper.'
 } catch {
     foreach ($file in $changedFiles) {
         if ($file.Backup) { Copy-Item -LiteralPath $file.Backup -Destination $file.Destination -Force }

@@ -13,6 +13,7 @@ enum ExtraRole {
     Grabbing, ZoomIn, ZoomOut, RowSelect, ColumnSelect, VerticalText, Alias,
     Grab, Cell, ColumnResize, RowResize, SelectionBar, AutoScrollBoth, Up, Unavailable,
     ScrollLeft, ScrollNorthwest, ScrollNortheast, ScrollSouthwest, ScrollSoutheast,
+    CellSelect, WordHideWhitespace, WordShowWhitespace, LinkSelect,
     Count
 };
 
@@ -25,12 +26,14 @@ constexpr const wchar_t* kFiles[] = {
     L"vertical_resize.cur", L"normal_select.cur", L"extras\\office-move.cur",
     L"alternate_select.cur", L"unavailable.cur", L"extras\\scroll-left.cur",
     L"extras\\scroll-northwest.cur", L"extras\\scroll-northeast.cur",
-    L"extras\\scroll-southwest.cur", L"extras\\scroll-southeast.cur"
+    L"extras\\scroll-southwest.cur", L"extras\\scroll-southeast.cur",
+    L"extras\\cell-select.cur", L"extras\\word-hide-whitespace.cur",
+    L"extras\\word-show-whitespace.cur", L"link_select.cur"
 };
 static_assert(ARRAYSIZE(kFiles) == Count);
 
 struct CachedCursor { int role, width, height; HCURSOR cursor; };
-CachedCursor g_cursors[64]{};
+CachedCursor g_cursors[128]{};
 size_t g_cursorCount;
 SRWLOCK g_cursorLock = SRWLOCK_INIT;
 
@@ -76,18 +79,43 @@ int AutoScrollRole(HCURSOR cursor) {
     return -1;
 }
 
-int OfficeRole(WORD id) {
+int OartRole(WORD id) {
     switch (id) {
         case 2014: return SelectionBar;
         case 2026: return Unavailable;
         case 2048: case 2049: case 2050: return OfficeMove;
-        case 1150: case 2054: return RowResize;
-        case 1151: case 2053: return ColumnResize;
+        case 2054: return RowResize;
+        case 2053: return ColumnResize;
         case 2030: case 2031: case 2032: return OfficeRotate;
         case 2027: case 2028: case 2029: return FormatPainter;
         case 2041: case 2055: return Eraser;
         case 2066: return Eyedropper;
         case 2025: return Copy;
+        default: return -1;
+    }
+}
+
+int WordRole(WORD id) {
+    switch (id) {
+        case 1010: return ColumnSelect;
+        case 1020: return Copy;
+        case 1030: case 1340: case 1427: case 1428: return OfficeMove;
+        case 1140: case 1423: return SelectionBar;
+        case 1150: return RowResize;
+        case 1151: return ColumnResize;
+        case 1190: return LinkSelect;
+        case 1200: case 1210: case 1220: case 1225: case 1380: case 1440: return FormatPainter;
+        case 1270: return ZoomIn;
+        case 1310: return ZoomOut;
+        case 1370: return VerticalText;
+        case 1424: case 1425: case 1426: return OfficeRotate;
+        case 1449: return Eraser;
+        case 1460: return CellSelect;
+        case 1461: return WordShowWhitespace;
+        case 1462: return WordHideWhitespace;
+        case 1464: return Grab;
+        case 1465: return Grabbing;
+        case 1471: return Eyedropper;
         default: return -1;
     }
 }
@@ -103,10 +131,9 @@ bool OfficeProcess() {
            !_wcsicmp(base, L"EXCEL.EXE") || !_wcsicmp(base, L"OUTLOOK.EXE");
 }
 
-bool MatchesOfficeResource(HCURSOR cursor, const ICONINFOEXW& icon) {
+bool MatchesOfficeResource(HCURSOR cursor, const ICONINFOEXW& icon, bool wordResource) {
     int width, height;
     if (!CursorDimensions(icon, width, height)) return false;
-    const bool wordResource = icon.wResID == 1150 || icon.wResID == 1151;
     HMODULE module = GetModuleHandleW(wordResource ? L"wwlib.dll" : L"oart.dll");
     bool mustFree = false;
     if (!module) {
@@ -130,9 +157,11 @@ bool MatchesOfficeResource(HCURSOR cursor, const ICONINFOEXW& icon) {
 }
 
 int RecognizedExtra(HCURSOR cursor, const ICONINFOEXW& icon) {
-    if (OfficeProcess()) {
-        const int officeRole = OfficeRole(icon.wResID);
-        if (officeRole >= 0 && MatchesOfficeResource(cursor, icon)) return officeRole;
+    if (OfficeProcess() && icon.wResID) {
+        const int wordRole = WordRole(icon.wResID);
+        if (wordRole >= 0 && MatchesOfficeResource(cursor, icon, true)) return wordRole;
+        const int oartRole = OartRole(icon.wResID);
+        if (oartRole >= 0 && MatchesOfficeResource(cursor, icon, false)) return oartRole;
     }
 
     Fingerprint fingerprint;
@@ -148,6 +177,7 @@ int RecognizedExtra(HCURSOR cursor, const ICONINFOEXW& icon) {
         }
     }
     if (role == Role::Unknown && GetFingerprint(cursor, fingerprint)) role = RecognizeFingerprint(fingerprint);
+    if (role == Role::Unknown && GetColorBitmapFingerprint(cursor, fingerprint)) role = RecognizeColorFingerprint(fingerprint);
     switch (role) {
         case Role::Grab: return Grab;
         case Role::Grabbing: return Grabbing;
@@ -162,6 +192,7 @@ int RecognizedExtra(HCURSOR cursor, const ICONINFOEXW& icon) {
         case Role::SelectionBar: return SelectionBar;
         case Role::RowSelect: return RowSelect;
         case Role::ColSelect: return ColumnSelect;
+        case Role::DragMove: return OfficeMove;
         default: return -1;
     }
 }

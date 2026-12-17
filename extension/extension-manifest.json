@@ -1,5 +1,5 @@
 {
-  "dllSha256": "20b9c15be31c786260ad412e693d39e45b9236dd5cc858375bf4eefb45206e0c",
+  "dllSha256": "1df47fe72bae4ca4de81eb2c8cd27335e2fd2518f7e2fa838828029554417a52",
   "files": [
     {
       "path": "cursors/office-move.cur",
@@ -74,12 +74,24 @@
       "sha256": "53d448f0eb523a02f884a15824405952436bae6bff8f46df41aaee38a7b658a6"
     },
     {
+      "path": "cursors/cell-select.cur",
+      "sha256": "78897d96dda262cf2ee0366cdf1419e42b49728827611e623ac13f907350b1c5"
+    },
+    {
+      "path": "cursors/word-hide-whitespace.cur",
+      "sha256": "94199795c8447d6d6d5244b1fd07ea477271424e1dbfa4c235a8324b01fea90e"
+    },
+    {
+      "path": "cursors/word-show-whitespace.cur",
+      "sha256": "5c88e1b5a64d1daba2f8540e4ccc9862d5bb777c8c83ec8cb4d175a7bd0a1191"
+    },
+    {
       "path": "bin/NaiwaCursorAppKeeper.exe",
-      "sha256": "7216e78c7303954be8f1f5862c4f230d2992cc6e7cbb5464ff675d703ba70572"
+      "sha256": "98b96f500500e22cbf4812531bce5fae170944a8c089bbac1e9bbb5d2957c479"
     },
     {
       "path": "bin/NaiwaAppHook64.dll",
-      "sha256": "20b9c15be31c786260ad412e693d39e45b9236dd5cc858375bf4eefb45206e0c"
+      "sha256": "1df47fe72bae4ca4de81eb2c8cd27335e2fd2518f7e2fa838828029554417a52"
     }
   ]
 }

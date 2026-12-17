@@ -8,7 +8,7 @@
 
 enum class Role : int {
     Unknown = -1, Grab, Grabbing, Cell, Copy, Alias, ZoomIn, ZoomOut,
-    ColResize, RowResize, VerticalText, SelectionBar, RowSelect, ColSelect, Count
+    ColResize, RowResize, VerticalText, SelectionBar, RowSelect, ColSelect, DragMove, Count
 };
 
 struct Fingerprint {
@@ -409,6 +409,124 @@ bool GetFingerprint(HCURSOR cursor, Fingerprint& hash) {
 
 Role RecognizeFingerprint(const Fingerprint& hash) {
     for (const auto& signature : kSignatures) {
+        if (signature.first == hash.first && signature.second == hash.second) {
+            return signature.role;
+        }
+    }
+    return Role::Unknown;
+}
+
+// Color-bitmap-only signatures for Qt 6 built-in PNG cursors (e.g. WeChat / Weixin).
+// Hashing normalized 32-bit BGRA (alpha==0 pixels zeroed) ignores platform mask dithering.
+static constexpr CursorSignature kColorSignatures[] = {
+    {0x0535b2ebb3e2752cULL, 0xb4cc1a4787dde48fULL, Role::Alias}, // draglinkcursor_48.png (straight)
+    {0x0b8d41b8860503d9ULL, 0x1a75debf46e440e5ULL, Role::Copy}, // dragcopycursor_64.png (premul_round)
+    {0x0c1f32e5ee25b68eULL, 0x989f8344fc5101dcULL, Role::Grabbing}, // closedhandcursor_32.png (premul_round)
+    {0x0c5527fc86577969ULL, 0xc1354666304775bfULL, Role::Alias}, // draglinkcursor_48.png (premul_round)
+    {0x16125a79f37eeeb5ULL, 0xb280a7f98cd69000ULL, Role::RowResize}, // splitvcursor_48.png (premul_round)
+    {0x1996edc8f8e969f1ULL, 0xd6ebde6e044c04f9ULL, Role::DragMove}, // dragmovecursor_32.png (premul_floor)
+    {0x1a08dac2c0e26f9cULL, 0xf28c414c6bae392cULL, Role::Alias}, // draglinkcursor_32.png (premul_floor)
+    {0x1ca20fef1c944c15ULL, 0xeeb63caacad4ce2bULL, Role::ColResize}, // splithcursor_48.png (premul_floor)
+    {0x224167af945edc85ULL, 0xb7bdc4ab71bebfa6ULL, Role::ColResize}, // splithcursor_64.png (straight)
+    {0x230bf29528399c8eULL, 0x5bac83230721269aULL, Role::Grabbing}, // closedhandcursor_64.png (straight)
+    {0x286eaf8de8db2c48ULL, 0x0975b683c384f08dULL, Role::Grab}, // openhandcursor_64.png (premul_round)
+    {0x2f9b9336c6e23b45ULL, 0x39481a58e197abe2ULL, Role::ColResize}, // splithcursor_32.png (premul_floor)
+    {0x327b4488d5a029c0ULL, 0xf8167b45caf1fb9dULL, Role::Alias}, // draglinkcursor_32.png (premul_round)
+    {0x32e2ca4ad15a32e5ULL, 0x2f22c2b09831f446ULL, Role::RowResize}, // splitvcursor_64.png (straight)
+    {0x32ebb4018c618ccbULL, 0xf0f010759ed6b69fULL, Role::Grab}, // openhandcursor_32.png (straight)
+    {0x383dc277815dbf36ULL, 0x9384b083a26041a3ULL, Role::DragMove}, // dragmovecursor_64.png (premul_round)
+    {0x4116806385a5e41fULL, 0xa01d027ef334ec65ULL, Role::DragMove}, // dragmovecursor_32.png (straight)
+    {0x42af0f961a30f903ULL, 0x79b198bc99c82e6fULL, Role::Grabbing}, // closedhandcursor_32.png (premul_floor)
+    {0x47d646fa338ec717ULL, 0xb8513e0f776cb01aULL, Role::Copy}, // dragcopycursor_32.png (premul_floor)
+    {0x4c396cf259b3f9ceULL, 0x6a76d6a22c4a7824ULL, Role::Alias}, // draglinkcursor_32.png (straight)
+    {0x511e6bf03e22c1adULL, 0x0c4559bb0b273635ULL, Role::RowResize}, // splitvcursor_32.png (premul_floor)
+    {0x56959751e7b23c34ULL, 0x7d89a1bbf6c053f6ULL, Role::ColResize}, // splithcursor_32.png (straight)
+    {0x56bb7122e08f81f9ULL, 0x046023774b2155e8ULL, Role::Copy}, // dragcopycursor_64.png (premul_floor)
+    {0x57dec2cfb85bf156ULL, 0x9693de05a74f8d75ULL, Role::Grabbing}, // closedhandcursor_32.png (straight)
+    {0x5a1a6bc91b56608dULL, 0x0d67e23e595769d4ULL, Role::RowResize}, // splitvcursor_48.png (straight)
+    {0x5d3cd74a946ec0f0ULL, 0xd8898efde25a5208ULL, Role::Grab}, // openhandcursor_48.png (straight)
+    {0x674c0062c61addadULL, 0xd85e8840f522a9a7ULL, Role::ColResize}, // splithcursor_48.png (premul_round)
+    {0x8004501a7c915e7bULL, 0x583132ec8a289cb0ULL, Role::Alias}, // draglinkcursor_48.png (premul_floor)
+    {0x807edb4889c169a2ULL, 0x9097be36d7b08dafULL, Role::Alias}, // draglinkcursor_64.png (premul_round)
+    {0x832b34cbf54d073bULL, 0xa1b37c754a70d8a0ULL, Role::DragMove}, // dragmovecursor_48.png (straight)
+    {0x864fe07742583dcdULL, 0xbb42bff90c8e6406ULL, Role::ColResize}, // splithcursor_48.png (straight)
+    {0x875e7fe9be013171ULL, 0x3828867cfc50a28fULL, Role::Copy}, // dragcopycursor_32.png (straight)
+    {0x8b53e9f0d7980e96ULL, 0x237c205849496fa3ULL, Role::DragMove}, // dragmovecursor_64.png (premul_floor)
+    {0x8bb0f4a08f57956dULL, 0x6e0316c92c56bb23ULL, Role::Copy}, // dragcopycursor_48.png (premul_round)
+    {0x8c7833c595ba70a0ULL, 0x4d4d7dca89920c20ULL, Role::ColResize}, // splithcursor_32.png (premul_round)
+    {0x98e288340621cd1eULL, 0xcf3e82f3a1d6bd06ULL, Role::Grabbing}, // closedhandcursor_48.png (premul_floor)
+    {0x9c953e5795ad7522ULL, 0x5d6c890d59ab22efULL, Role::Alias}, // draglinkcursor_64.png (premul_floor)
+    {0xa341d6b803592903ULL, 0xcb9322621efe793fULL, Role::Grab}, // openhandcursor_32.png (premul_round)
+    {0xa3704a082135ccf8ULL, 0xd31dfd7e76c5745dULL, Role::Grab}, // openhandcursor_64.png (premul_floor)
+    {0xaaec1a4983c617fbULL, 0x6deffe989a02d69fULL, Role::Grabbing}, // closedhandcursor_48.png (premul_round)
+    {0xacbf02297d1ddc40ULL, 0x451c924b4776eefeULL, Role::Grab}, // openhandcursor_32.png (premul_floor)
+    {0xb00119ad3e983e1bULL, 0x807fe8f195feec45ULL, Role::Copy}, // dragcopycursor_48.png (premul_floor)
+    {0xb1c6286018ba0a9cULL, 0x2e370e5c1a6fafbcULL, Role::Grabbing}, // closedhandcursor_64.png (premul_round)
+    {0xbf3a60abd3fae096ULL, 0x7927a7b08d437331ULL, Role::Grab}, // openhandcursor_48.png (premul_floor)
+    {0xc02b152acab0db81ULL, 0x12d560cfacf42ae8ULL, Role::Grab}, // openhandcursor_64.png (straight)
+    {0xc15c52872f5d2976ULL, 0xefcb0ddd019e60a9ULL, Role::DragMove}, // dragmovecursor_64.png (straight)
+    {0xc824401e8259fd08ULL, 0x290e213f94364d3cULL, Role::RowResize}, // splitvcursor_32.png (premul_round)
+    {0xd3dae49a9fcf940aULL, 0x7b88e0f4d65a3770ULL, Role::Grabbing}, // closedhandcursor_48.png (straight)
+    {0xd6e0e47b30a86ba8ULL, 0x65112cff98edae62ULL, Role::Grabbing}, // closedhandcursor_64.png (premul_floor)
+    {0xdb63ed7f5a73a5f3ULL, 0x92891b14dafb3aedULL, Role::Copy}, // dragcopycursor_32.png (premul_round)
+    {0xde714cf96a10c704ULL, 0x7ac9d975aa805b06ULL, Role::Grab}, // openhandcursor_48.png (premul_round)
+    {0xe23dae248abada59ULL, 0xd31962c4fd5d04c8ULL, Role::DragMove}, // dragmovecursor_48.png (premul_floor)
+    {0xe77571fd83ba8416ULL, 0x92cdf3cb9cb3b936ULL, Role::Alias}, // draglinkcursor_64.png (straight)
+    {0xe9ed57948721bc71ULL, 0x8bb654a6a0383a7dULL, Role::DragMove}, // dragmovecursor_32.png (premul_round)
+    {0xf1d2d4debbf2dc89ULL, 0x7e60bc7d543e122eULL, Role::DragMove}, // dragmovecursor_48.png (premul_round)
+    {0xf254b4131ce6fd8cULL, 0x1b6d07e31632eb27ULL, Role::RowResize}, // splitvcursor_32.png (straight)
+    {0xf374ed19ba3503bfULL, 0x6d06ab2cb131759aULL, Role::Copy}, // dragcopycursor_48.png (straight)
+    {0xf68a03f6f8228671ULL, 0x7794106b0932a146ULL, Role::Copy}, // dragcopycursor_64.png (straight)
+    {0xf7c52d34723a98c5ULL, 0x465cec7d1628a176ULL, Role::RowResize}, // splitvcursor_48.png (premul_floor)
+};
+
+bool GetColorBitmapFingerprint(HCURSOR cursor, Fingerprint& hash) {
+    ICONINFO info{};
+    if (!cursor || !GetIconInfo(cursor, &info)) {
+        return false;
+    }
+    bool ok = false;
+    if (!info.fIcon && info.hbmColor) {
+        BITMAP object{};
+        if (GetObjectW(info.hbmColor, sizeof(object), &object) &&
+            object.bmWidth > 0 && object.bmWidth <= 256 &&
+            object.bmHeight > 0 && object.bmHeight <= 256) {
+            HDC dc = CreateCompatibleDC(nullptr);
+            size_t bytes = static_cast<size_t>(object.bmWidth) * object.bmHeight * 4;
+            unsigned char* pixels = dc ? static_cast<unsigned char*>(HeapAlloc(GetProcessHeap(), HEAP_ZERO_MEMORY, bytes)) : nullptr;
+            if (dc && pixels) {
+                BITMAPINFO bi{};
+                bi.bmiHeader.biSize = sizeof(BITMAPINFOHEADER);
+                bi.bmiHeader.biWidth = object.bmWidth;
+                bi.bmiHeader.biHeight = -object.bmHeight;
+                bi.bmiHeader.biPlanes = 1;
+                bi.bmiHeader.biBitCount = 32;
+                if (GetDIBits(dc, info.hbmColor, 0, object.bmHeight, pixels, &bi, DIB_RGB_COLORS) == object.bmHeight) {
+                    for (size_t i = 0; i < bytes; i += 4) {
+                        if (pixels[i + 3] == 0) {
+                            pixels[i] = 0;
+                            pixels[i + 1] = 0;
+                            pixels[i + 2] = 0;
+                        }
+                    }
+                    hash = Fingerprint{};
+                    HashNumber(hash, object.bmWidth);
+                    HashNumber(hash, object.bmHeight);
+                    HashBytes(hash, pixels, bytes);
+                    ok = true;
+                }
+            }
+            if (pixels) HeapFree(GetProcessHeap(), 0, pixels);
+            if (dc) DeleteDC(dc);
+        }
+    }
+    if (info.hbmMask) DeleteObject(info.hbmMask);
+    if (info.hbmColor) DeleteObject(info.hbmColor);
+    return ok;
+}
+
+Role RecognizeColorFingerprint(const Fingerprint& hash) {
+    for (const auto& signature : kColorSignatures) {
         if (signature.first == hash.first && signature.second == hash.second) {
             return signature.role;
         }

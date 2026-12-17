@@ -1,0 +1,691 @@
+{
+  "version": 2,
+  "canvas_size_px": 72,
+  "visual_size_policy": "17 system cursors preserved (busy/working_in_background keep intentional enlargement); all 21 extra cursors normalized to ~1159-1160 px^2 visible alpha area at 72x72 px.",
+  "hooked_processes": [
+    {
+      "process": "POWERPNT.EXE",
+      "app": "Microsoft PowerPoint"
+    },
+    {
+      "process": "WINWORD.EXE",
+      "app": "Microsoft Word"
+    },
+    {
+      "process": "EXCEL.EXE",
+      "app": "Microsoft Excel"
+    },
+    {
+      "process": "OUTLOOK.EXE",
+      "app": "Microsoft Outlook"
+    },
+    {
+      "process": "chrome.exe",
+      "app": "Google Chrome"
+    },
+    {
+      "process": "msedge.exe",
+      "app": "Microsoft Edge"
+    },
+    {
+      "process": "Weixin.exe",
+      "app": "微信 (WeChat 4.x Qt6)"
+    },
+    {
+      "process": "WeChat.exe",
+      "app": "微信 (WeChat)"
+    },
+    {
+      "process": "WeChatAppEx.exe",
+      "app": "微信小程序 / 内置浏览器"
+    }
+  ],
+  "system_standard_17": [
+    {
+      "role": "Arrow",
+      "name": "正常选择",
+      "win32_id": 32512,
+      "naiwa_cursor": "cursors/normal_select.cur",
+      "scope": "Windows 全局"
+    },
+    {
+      "role": "Help",
+      "name": "帮助选择",
+      "win32_id": 32651,
+      "naiwa_cursor": "cursors/help_select.cur",
+      "scope": "Windows 全局"
+    },
+    {
+      "role": "AppStarting",
+      "name": "后台运行",
+      "win32_id": 32650,
+      "naiwa_cursor": "cursors/working_in_background.cur",
+      "scope": "Windows 全局"
+    },
+    {
+      "role": "Wait",
+      "name": "忙碌",
+      "win32_id": 32514,
+      "naiwa_cursor": "cursors/busy.cur",
+      "scope": "Windows 全局"
+    },
+    {
+      "role": "Crosshair",
+      "name": "精确选择",
+      "win32_id": 32515,
+      "naiwa_cursor": "cursors/precision_select.cur",
+      "scope": "Windows 全局"
+    },
+    {
+      "role": "IBeam",
+      "name": "文本选择",
+      "win32_id": 32513,
+      "naiwa_cursor": "cursors/text_select.cur",
+      "scope": "Windows 全局"
+    },
+    {
+      "role": "NWPen",
+      "name": "手写",
+      "win32_id": 32631,
+      "naiwa_cursor": "cursors/handwriting.cur",
+      "scope": "Windows 全局"
+    },
+    {
+      "role": "No",
+      "name": "不可用",
+      "win32_id": 32648,
+      "naiwa_cursor": "cursors/unavailable.cur",
+      "scope": "Windows 全局"
+    },
+    {
+      "role": "SizeNS",
+      "name": "垂直调整",
+      "win32_id": 32645,
+      "naiwa_cursor": "cursors/vertical_resize.cur",
+      "scope": "Windows 全局"
+    },
+    {
+      "role": "SizeWE",
+      "name": "水平调整",
+      "win32_id": 32644,
+      "naiwa_cursor": "cursors/horizontal_resize.cur",
+      "scope": "Windows 全局"
+    },
+    {
+      "role": "SizeNWSE",
+      "name": "对角调整 ↘",
+      "win32_id": 32642,
+      "naiwa_cursor": "cursors/diagonal_resize_nwse.cur",
+      "scope": "Windows 全局"
+    },
+    {
+      "role": "SizeNESW",
+      "name": "对角调整 ↗",
+      "win32_id": 32643,
+      "naiwa_cursor": "cursors/diagonal_resize_nesw.cur",
+      "scope": "Windows 全局"
+    },
+    {
+      "role": "SizeAll",
+      "name": "移动",
+      "win32_id": 32646,
+      "naiwa_cursor": "cursors/move.cur",
+      "scope": "Windows 全局"
+    },
+    {
+      "role": "UpArrow",
+      "name": "候选选择",
+      "win32_id": 32516,
+      "naiwa_cursor": "cursors/alternate_select.cur",
+      "scope": "Windows 全局"
+    },
+    {
+      "role": "Hand",
+      "name": "链接选择",
+      "win32_id": 32649,
+      "naiwa_cursor": "cursors/link_select.cur",
+      "scope": "Windows 全局"
+    },
+    {
+      "role": "Pin",
+      "name": "位置选择",
+      "win32_id": 32671,
+      "naiwa_cursor": "cursors/location_select.cur",
+      "scope": "Windows 全局"
+    },
+    {
+      "role": "Person",
+      "name": "个人选择",
+      "win32_id": 32672,
+      "naiwa_cursor": "cursors/person_select.cur",
+      "scope": "Windows 全局"
+    }
+  ],
+  "windows_autoscroll_11": [
+    {
+      "win32_id": 32652,
+      "name": "上下滚动",
+      "naiwa_cursor": "cursors/vertical_resize.cur"
+    },
+    {
+      "win32_id": 32653,
+      "name": "左右滚动",
+      "naiwa_cursor": "cursors/horizontal_resize.cur"
+    },
+    {
+      "win32_id": 32654,
+      "name": "四向滚动",
+      "naiwa_cursor": "extension/cursors/office-move.cur"
+    },
+    {
+      "win32_id": 32655,
+      "name": "向上滚动",
+      "naiwa_cursor": "cursors/alternate_select.cur"
+    },
+    {
+      "win32_id": 32656,
+      "name": "向下滚动",
+      "naiwa_cursor": "extension/cursors/column-select.cur"
+    },
+    {
+      "win32_id": 32657,
+      "name": "向左滚动",
+      "naiwa_cursor": "extension/cursors/scroll-left.cur"
+    },
+    {
+      "win32_id": 32658,
+      "name": "向右滚动",
+      "naiwa_cursor": "extension/cursors/row-select.cur"
+    },
+    {
+      "win32_id": 32659,
+      "name": "向左上滚动",
+      "naiwa_cursor": "extension/cursors/scroll-northwest.cur"
+    },
+    {
+      "win32_id": 32660,
+      "name": "向右上滚动",
+      "naiwa_cursor": "extension/cursors/scroll-northeast.cur"
+    },
+    {
+      "win32_id": 32661,
+      "name": "向左下滚动",
+      "naiwa_cursor": "extension/cursors/scroll-southwest.cur"
+    },
+    {
+      "win32_id": 32662,
+      "name": "向右下滚动",
+      "naiwa_cursor": "extension/cursors/scroll-southeast.cur"
+    }
+  ],
+  "office_oart_dll": [
+    {
+      "resource_ids": [
+        2014
+      ],
+      "name": "普通选择",
+      "naiwa_cursor": "cursors/normal_select.cur",
+      "apps": "PowerPoint / Word / Excel / Outlook"
+    },
+    {
+      "resource_ids": [
+        2025
+      ],
+      "name": "复制拖动",
+      "naiwa_cursor": "extension/cursors/copy.cur",
+      "apps": "PowerPoint / Word / Excel / Outlook"
+    },
+    {
+      "resource_ids": [
+        2026
+      ],
+      "name": "不可用",
+      "naiwa_cursor": "cursors/unavailable.cur",
+      "apps": "PowerPoint / Word / Excel / Outlook"
+    },
+    {
+      "resource_ids": [
+        2027,
+        2028,
+        2029
+      ],
+      "name": "格式刷",
+      "naiwa_cursor": "extension/cursors/format-painter.cur",
+      "apps": "PowerPoint / Word / Excel / Outlook"
+    },
+    {
+      "resource_ids": [
+        2030,
+        2031,
+        2032
+      ],
+      "name": "旋转对象",
+      "naiwa_cursor": "extension/cursors/office-rotate.cur",
+      "apps": "PowerPoint / Word / Excel / Outlook"
+    },
+    {
+      "resource_ids": [
+        2041,
+        2055
+      ],
+      "name": "橡皮擦",
+      "naiwa_cursor": "extension/cursors/eraser.cur",
+      "apps": "PowerPoint / Word / Excel / Outlook"
+    },
+    {
+      "resource_ids": [
+        2048,
+        2049,
+        2050
+      ],
+      "name": "移动对象",
+      "naiwa_cursor": "extension/cursors/office-move.cur",
+      "apps": "PowerPoint / Word / Excel / Outlook"
+    },
+    {
+      "resource_ids": [
+        2053
+      ],
+      "name": "列宽调整",
+      "naiwa_cursor": "cursors/horizontal_resize.cur",
+      "apps": "PowerPoint / Word / Excel / Outlook"
+    },
+    {
+      "resource_ids": [
+        2054
+      ],
+      "name": "行高调整",
+      "naiwa_cursor": "cursors/vertical_resize.cur",
+      "apps": "PowerPoint / Word / Excel / Outlook"
+    },
+    {
+      "resource_ids": [
+        2066
+      ],
+      "name": "吸管",
+      "naiwa_cursor": "extension/cursors/eyedropper.cur",
+      "apps": "PowerPoint / Word / Excel / Outlook"
+    }
+  ],
+  "word_wwlib_dll": [
+    {
+      "resource_ids": [
+        1010
+      ],
+      "name": "表格选择列（实心下箭头）",
+      "naiwa_cursor": "extension/cursors/column-select.cur",
+      "hotspot_72": [
+        32,
+        63
+      ]
+    },
+    {
+      "resource_ids": [
+        1020
+      ],
+      "name": "复制拖动",
+      "naiwa_cursor": "extension/cursors/copy.cur",
+      "hotspot_72": [
+        15,
+        14
+      ]
+    },
+    {
+      "resource_ids": [
+        1030,
+        1340,
+        1427,
+        1428
+      ],
+      "name": "移动图片 / 浮动对象",
+      "naiwa_cursor": "extension/cursors/office-move.cur",
+      "hotspot_72": [
+        29,
+        30
+      ]
+    },
+    {
+      "resource_ids": [
+        1140,
+        1423
+      ],
+      "name": "左侧选行 / 绘图选择箭头",
+      "naiwa_cursor": "cursors/normal_select.cur",
+      "hotspot_72": [
+        14,
+        14
+      ]
+    },
+    {
+      "resource_ids": [
+        1150
+      ],
+      "name": "表格行高调整",
+      "naiwa_cursor": "cursors/vertical_resize.cur",
+      "hotspot_72": [
+        36,
+        36
+      ]
+    },
+    {
+      "resource_ids": [
+        1151
+      ],
+      "name": "表格列宽调整",
+      "naiwa_cursor": "cursors/horizontal_resize.cur",
+      "hotspot_72": [
+        36,
+        36
+      ]
+    },
+    {
+      "resource_ids": [
+        1190
+      ],
+      "name": "链接手指",
+      "naiwa_cursor": "cursors/link_select.cur",
+      "hotspot_72": [
+        12,
+        12
+      ]
+    },
+    {
+      "resource_ids": [
+        1200,
+        1210,
+        1220,
+        1225,
+        1380,
+        1440
+      ],
+      "name": "格式刷",
+      "naiwa_cursor": "extension/cursors/format-painter.cur",
+      "hotspot_72": [
+        15,
+        11
+      ]
+    },
+    {
+      "resource_ids": [
+        1270
+      ],
+      "name": "放大",
+      "naiwa_cursor": "extension/cursors/zoom-in.cur",
+      "hotspot_72": [
+        24,
+        21
+      ]
+    },
+    {
+      "resource_ids": [
+        1310
+      ],
+      "name": "缩小",
+      "naiwa_cursor": "extension/cursors/zoom-out.cur",
+      "hotspot_72": [
+        27,
+        23
+      ]
+    },
+    {
+      "resource_ids": [
+        1370
+      ],
+      "name": "竖排文字",
+      "naiwa_cursor": "extension/cursors/vertical-text.cur",
+      "hotspot_72": [
+        36,
+        45
+      ]
+    },
+    {
+      "resource_ids": [
+        1424,
+        1425,
+        1426
+      ],
+      "name": "旋转对象",
+      "naiwa_cursor": "extension/cursors/office-rotate.cur",
+      "hotspot_72": [
+        55,
+        24
+      ]
+    },
+    {
+      "resource_ids": [
+        1449
+      ],
+      "name": "橡皮擦",
+      "naiwa_cursor": "extension/cursors/eraser.cur",
+      "hotspot_72": [
+        22,
+        54
+      ]
+    },
+    {
+      "resource_ids": [
+        1460
+      ],
+      "name": "表格选择单元格（右上小黑箭头）",
+      "naiwa_cursor": "extension/cursors/cell-select.cur",
+      "hotspot_72": [
+        59,
+        12
+      ]
+    },
+    {
+      "resource_ids": [
+        1461
+      ],
+      "name": "显示页面空白（页间距向外双箭头）",
+      "naiwa_cursor": "extension/cursors/word-show-whitespace.cur",
+      "hotspot_72": [
+        28,
+        36
+      ]
+    },
+    {
+      "resource_ids": [
+        1462
+      ],
+      "name": "隐藏页面空白（页间距向内双箭头）",
+      "naiwa_cursor": "extension/cursors/word-hide-whitespace.cur",
+      "hotspot_72": [
+        28,
+        36
+      ]
+    },
+    {
+      "resource_ids": [
+        1464
+      ],
+      "name": "张手抓取",
+      "naiwa_cursor": "cursors/move.cur",
+      "hotspot_72": [
+        36,
+        36
+      ]
+    },
+    {
+      "resource_ids": [
+        1465
+      ],
+      "name": "握拳抓取",
+      "naiwa_cursor": "extension/cursors/grabbing.cur",
+      "hotspot_72": [
+        22,
+        26
+      ]
+    },
+    {
+      "resource_ids": [
+        1471
+      ],
+      "name": "吸管",
+      "naiwa_cursor": "extension/cursors/eyedropper.cur",
+      "hotspot_72": [
+        13,
+        15
+      ]
+    }
+  ],
+  "wechat_qt6": [
+    {
+      "qt_assets": [
+        "splitvcursor_32.png",
+        "splitvcursor_48.png",
+        "splitvcursor_64.png"
+      ],
+      "qt_shape": "Qt::SplitVCursor",
+      "name": "聊天区上下分割调整",
+      "naiwa_cursor": "cursors/vertical_resize.cur",
+      "match_method": "32位颜色位图指纹"
+    },
+    {
+      "qt_assets": [
+        "splithcursor_32.png",
+        "splithcursor_48.png",
+        "splithcursor_64.png"
+      ],
+      "qt_shape": "Qt::SplitHCursor",
+      "name": "会话列表左右分割调整",
+      "naiwa_cursor": "cursors/horizontal_resize.cur",
+      "match_method": "32位颜色位图指纹"
+    },
+    {
+      "qt_assets": [
+        "openhandcursor_32.png",
+        "openhandcursor_48.png",
+        "openhandcursor_64.png"
+      ],
+      "qt_shape": "Qt::OpenHandCursor",
+      "name": "张手抓取",
+      "naiwa_cursor": "cursors/move.cur",
+      "match_method": "32位颜色位图指纹"
+    },
+    {
+      "qt_assets": [
+        "closedhandcursor_32.png",
+        "closedhandcursor_48.png",
+        "closedhandcursor_64.png"
+      ],
+      "qt_shape": "Qt::ClosedHandCursor",
+      "name": "握拳拖动",
+      "naiwa_cursor": "extension/cursors/grabbing.cur",
+      "match_method": "32位颜色位图指纹"
+    },
+    {
+      "qt_assets": [
+        "dragcopycursor_32.png",
+        "dragcopycursor_48.png",
+        "dragcopycursor_64.png"
+      ],
+      "qt_shape": "Qt::DragCopyCursor",
+      "name": "拖放复制",
+      "naiwa_cursor": "extension/cursors/copy.cur",
+      "match_method": "32位颜色位图指纹"
+    },
+    {
+      "qt_assets": [
+        "draglinkcursor_32.png",
+        "draglinkcursor_48.png",
+        "draglinkcursor_64.png"
+      ],
+      "qt_shape": "Qt::DragLinkCursor",
+      "name": "拖放创建快捷方式",
+      "naiwa_cursor": "extension/cursors/alias-link.cur",
+      "match_method": "32位颜色位图指纹"
+    },
+    {
+      "qt_assets": [
+        "dragmovecursor_32.png",
+        "dragmovecursor_48.png",
+        "dragmovecursor_64.png"
+      ],
+      "qt_shape": "Qt::DragMoveCursor",
+      "name": "拖放移动",
+      "naiwa_cursor": "extension/cursors/office-move.cur",
+      "match_method": "32位颜色位图指纹"
+    }
+  ],
+  "browser_and_fingerprint": [
+    {
+      "role": "Grab",
+      "name": "可以抓取（grab）",
+      "naiwa_cursor": "cursors/move.cur",
+      "apps": "Chrome / Edge / WeChatAppEx"
+    },
+    {
+      "role": "Grabbing",
+      "name": "正在抓取（grabbing）",
+      "naiwa_cursor": "extension/cursors/grabbing.cur",
+      "apps": "Chrome / Edge / WeChatAppEx"
+    },
+    {
+      "role": "ZoomIn",
+      "name": "放大（zoom-in）",
+      "naiwa_cursor": "extension/cursors/zoom-in.cur",
+      "apps": "Chrome / Edge / WeChatAppEx"
+    },
+    {
+      "role": "ZoomOut",
+      "name": "缩小（zoom-out）",
+      "naiwa_cursor": "extension/cursors/zoom-out.cur",
+      "apps": "Chrome / Edge / WeChatAppEx"
+    },
+    {
+      "role": "Copy",
+      "name": "复制拖动（copy）",
+      "naiwa_cursor": "extension/cursors/copy.cur",
+      "apps": "Chrome / Edge / WeChatAppEx"
+    },
+    {
+      "role": "Alias",
+      "name": "创建快捷方式（alias）",
+      "naiwa_cursor": "extension/cursors/alias-link.cur",
+      "apps": "Chrome / Edge / WeChatAppEx"
+    },
+    {
+      "role": "Cell",
+      "name": "单元格选择（cell）",
+      "naiwa_cursor": "cursors/precision_select.cur",
+      "apps": "Chrome / Edge / WeChatAppEx"
+    },
+    {
+      "role": "ColResize",
+      "name": "列宽调整（col-resize）",
+      "naiwa_cursor": "cursors/horizontal_resize.cur",
+      "apps": "Chrome / Edge / WeChatAppEx"
+    },
+    {
+      "role": "RowResize",
+      "name": "行高调整（row-resize）",
+      "naiwa_cursor": "cursors/vertical_resize.cur",
+      "apps": "Chrome / Edge / WeChatAppEx"
+    },
+    {
+      "role": "VerticalText",
+      "name": "竖排文字（vertical-text）",
+      "naiwa_cursor": "extension/cursors/vertical-text.cur",
+      "apps": "Chrome / Edge / WeChatAppEx"
+    },
+    {
+      "role": "SelectionBar",
+      "name": "左侧选行箭头",
+      "naiwa_cursor": "cursors/normal_select.cur",
+      "apps": "Office / 常见应用"
+    },
+    {
+      "role": "RowSelect",
+      "name": "选择行（右箭头）",
+      "naiwa_cursor": "extension/cursors/row-select.cur",
+      "apps": "Office / 常见应用"
+    },
+    {
+      "role": "ColSelect",
+      "name": "选择列（下箭头）",
+      "naiwa_cursor": "extension/cursors/column-select.cur",
+      "apps": "Office / 常见应用"
+    }
+  ]
+}
