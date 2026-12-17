@@ -1,7 +1,7 @@
 {
   "version": 2,
   "canvas_size_px": 72,
-  "visual_size_policy": "17 system cursors preserved (busy/working_in_background keep intentional enlargement); all 21 extra cursors normalized to ~1159-1160 px^2 visible alpha area at 72x72 px.",
+  "visual_size_policy": "All 38 cursors (17 system + 21 extra) normalized by the Naiwa mascot body comprehensive dimension (60% convex-hull equivalent diameter + 40% body bbox geometric mean, targeting ~40.0 px on 72x72 canvas, canvas-fit capped at 70 px for full-height arrows). White fill inside blue rings of working_in_background and busy removed cleanly to transparent.",
   "hooked_processes": [
     {
       "process": "POWERPNT.EXE",
@@ -315,8 +315,8 @@
       "name": "表格选择列（实心下箭头）",
       "naiwa_cursor": "extension/cursors/column-select.cur",
       "hotspot_72": [
-        32,
-        63
+        30,
+        66
       ]
     },
     {
@@ -326,7 +326,7 @@
       "name": "复制拖动",
       "naiwa_cursor": "extension/cursors/copy.cur",
       "hotspot_72": [
-        15,
+        17,
         14
       ]
     },
@@ -340,7 +340,7 @@
       "name": "移动图片 / 浮动对象",
       "naiwa_cursor": "extension/cursors/office-move.cur",
       "hotspot_72": [
-        29,
+        31,
         30
       ]
     },
@@ -352,8 +352,8 @@
       "name": "左侧选行 / 绘图选择箭头",
       "naiwa_cursor": "cursors/normal_select.cur",
       "hotspot_72": [
-        14,
-        14
+        15,
+        15
       ]
     },
     {
@@ -385,8 +385,8 @@
       "name": "链接手指",
       "naiwa_cursor": "cursors/link_select.cur",
       "hotspot_72": [
-        12,
-        12
+        14,
+        21
       ]
     },
     {
@@ -401,8 +401,8 @@
       "name": "格式刷",
       "naiwa_cursor": "extension/cursors/format-painter.cur",
       "hotspot_72": [
-        15,
-        11
+        18,
+        14
       ]
     },
     {
@@ -412,8 +412,8 @@
       "name": "放大",
       "naiwa_cursor": "extension/cursors/zoom-in.cur",
       "hotspot_72": [
-        24,
-        21
+        25,
+        19
       ]
     },
     {
@@ -423,8 +423,8 @@
       "name": "缩小",
       "naiwa_cursor": "extension/cursors/zoom-out.cur",
       "hotspot_72": [
-        27,
-        23
+        25,
+        20
       ]
     },
     {
@@ -435,7 +435,7 @@
       "naiwa_cursor": "extension/cursors/vertical-text.cur",
       "hotspot_72": [
         36,
-        45
+        48
       ]
     },
     {
@@ -447,8 +447,8 @@
       "name": "旋转对象",
       "naiwa_cursor": "extension/cursors/office-rotate.cur",
       "hotspot_72": [
-        55,
-        24
+        60,
+        22
       ]
     },
     {
@@ -458,7 +458,7 @@
       "name": "橡皮擦",
       "naiwa_cursor": "extension/cursors/eraser.cur",
       "hotspot_72": [
-        22,
+        23,
         54
       ]
     },
@@ -469,8 +469,8 @@
       "name": "表格选择单元格（右上小黑箭头）",
       "naiwa_cursor": "extension/cursors/cell-select.cur",
       "hotspot_72": [
-        59,
-        12
+        62,
+        8
       ]
     },
     {
@@ -480,7 +480,7 @@
       "name": "显示页面空白（页间距向外双箭头）",
       "naiwa_cursor": "extension/cursors/word-show-whitespace.cur",
       "hotspot_72": [
-        28,
+        27,
         36
       ]
     },
@@ -491,7 +491,7 @@
       "name": "隐藏页面空白（页间距向内双箭头）",
       "naiwa_cursor": "extension/cursors/word-hide-whitespace.cur",
       "hotspot_72": [
-        28,
+        25,
         36
       ]
     },
@@ -513,7 +513,7 @@
       "name": "握拳抓取",
       "naiwa_cursor": "extension/cursors/grabbing.cur",
       "hotspot_72": [
-        22,
+        23,
         26
       ]
     },
@@ -524,7 +524,7 @@
       "name": "吸管",
       "naiwa_cursor": "extension/cursors/eyedropper.cur",
       "hotspot_72": [
-        13,
+        16,
         15
       ]
     }

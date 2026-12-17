@@ -22,87 +22,87 @@
     {
       "role": "Arrow",
       "file": "normal_select.cur",
-      "sha256": "616dc7c6e4e7c32588af3c5e46ec3927651d2059342c68a54c0820af5aa7b8ae"
+      "sha256": "e20f45debd4cd390caa96d70225e46a9250081628c79dd61346ebdc96e56a734"
     },
     {
       "role": "Help",
       "file": "help_select.cur",
-      "sha256": "808d173f55aea63c1bb58d3a5e6972e836848036d6d30813fc1916478166dfa7"
+      "sha256": "83eef53c63d69ec7022a51f1360e9a202dd5a08e745a26d1920381b3505b9fd1"
     },
     {
       "role": "AppStarting",
       "file": "working_in_background.cur",
-      "sha256": "9537f23289b5822b5e12357770d4ce282a2c6572ea933e6476063f14aad82616"
+      "sha256": "194f51be52b70332b1f913ba24ffb8ea9de65418fd10349a06d533b8d7adc720"
     },
     {
       "role": "Wait",
       "file": "busy.cur",
-      "sha256": "864cff47bd6334b24e63e13c4dcff2d857734ba86385007fd9d9f97d8dc64ce6"
+      "sha256": "14aa42e5bbdc368c8669b101034da8b134391f5a5cfa199e07e6c877a74a4ca6"
     },
     {
       "role": "Crosshair",
       "file": "precision_select.cur",
-      "sha256": "22667613ad581f36965530367cba8b365135066d87fb00b26e6df35bedd794ad"
+      "sha256": "e61ef74087c0d1113249d7aed7ce93e18a4141727b5c2046fe78398063c23a6c"
     },
     {
       "role": "IBeam",
       "file": "text_select.cur",
-      "sha256": "58ee89c4d19fb36e79c96abd847b9875d35d27ff8f1ea53761955b6b1a7482bc"
+      "sha256": "d6b040f21bc807048c3efdf684b0ab581efeef8cdcdac9fcef25fd0496f47592"
     },
     {
       "role": "NWPen",
       "file": "handwriting.cur",
-      "sha256": "d5698141e5537d7710887759a69f6fc9d1eeabd5f36bc8cbaf29b0afcdff90bd"
+      "sha256": "54bbeed1b3a6e0070650a613b0352dec8b70152a066a6d7f960479d4317c177a"
     },
     {
       "role": "No",
       "file": "unavailable.cur",
-      "sha256": "850fb717934ec6a6b5f7443256d07f4dbdc718cec26c3d7eb03234dc24891d13"
+      "sha256": "dbe1a6391383b189765c6a76980c1f8aa7641f3c5a149fd9c4c42bc1bad7c2db"
     },
     {
       "role": "SizeNS",
       "file": "vertical_resize.cur",
-      "sha256": "cd5483654fc577b1c5330cb017693f3da3744420bfa35a969a2e8f5882ea25ac"
+      "sha256": "f6e2a1e1b92faeb4cf1787a4fd5d77e259e97aef24f99e501897a46be2b510b0"
     },
     {
       "role": "SizeWE",
       "file": "horizontal_resize.cur",
-      "sha256": "0e0d0ba077a4a31ca23313dd56f0c40a23b0b7d80417abaa63cd753c89095c4c"
+      "sha256": "1145e617676d0b96028014a69cd137ef78b8f1c9a5ee5569cbaa012530661faf"
     },
     {
       "role": "SizeNWSE",
       "file": "diagonal_resize_nwse.cur",
-      "sha256": "adb1a5caf2ddb28c69a6ca39cbba21541a9a68df98af52a734f772056f4d4bc0"
+      "sha256": "9934708638f5cea74baf353484677d10cbdbacbd860c7bb219ab8e2a258aeaea"
     },
     {
       "role": "SizeNESW",
       "file": "diagonal_resize_nesw.cur",
-      "sha256": "ef5adbbbbf1cfda04c90a49e7d403e656030c29b600c3f9b84eea68658b16457"
+      "sha256": "59530929b14fa980325c1d8891b5a538fda3a23eab6dbd0de02f04efd027bd55"
     },
     {
       "role": "SizeAll",
       "file": "move.cur",
-      "sha256": "376b31e607815c3942587a9f0724f7019987e24399f2ccbfd1fd45ea00e16886"
+      "sha256": "745f5812c6f233ef2edc6aa6e52db8ecece2915a2ee4428070d77bd79a4b38d7"
     },
     {
       "role": "UpArrow",
       "file": "alternate_select.cur",
-      "sha256": "07054da9bf06709653233560739d33a8f28bd8371bee378ab5c2b4f3f7be8632"
+      "sha256": "d2539e928470036aa9d292a0b0171cfd0f2c708855a0fd49532c4bcc09e1ce36"
     },
     {
       "role": "Hand",
       "file": "link_select.cur",
-      "sha256": "583bf0c0b1266cf8bea3a5f3b9358d30f70f6d2d5e9c319ece2718d508a0afd8"
+      "sha256": "4f42c413e382385b4964848f9ec4a361b45ee99ddabf83d9797936f2d8a0b7ea"
     },
     {
       "role": "Pin",
       "file": "location_select.cur",
-      "sha256": "8e671270e3f2f48e827c326230cf61c1e54541706db03115fd3f71c8d5126cbb"
+      "sha256": "6a55c5ab6fd0240ab58af914312e92a2d764d19627aa99428ce0071ca3dad0f1"
     },
     {
       "role": "Person",
       "file": "person_select.cur",
-      "sha256": "c9b00468219bdbbed178e3a953b7ec6456ff3f86da5d99a29245a2ea54efc181"
+      "sha256": "23c34b23e67d9b09d8ebb63b5bd294f539c69c5b6aa0f7ab10087377da411c57"
     }
   ],
   "personSelectKeeper": {

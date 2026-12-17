@@ -1,657 +1,657 @@
 {
-  "total": 38,
-  "system_count": 17,
-  "extra_count": 21,
-  "extra_alpha_area_range": [
-    1158.97,
-    1163.01
+  "method": "naiwa_body_convex_hull_and_bbox_dimension_72px",
+  "target_naiwa_body_dim_72": 40.0,
+  "non_clamped_range": [
+    39.8,
+    40.14
   ],
+  "total": 38,
   "items": [
     {
       "group": "system",
-      "role": "Arrow",
+      "role": "正常选择",
       "file": "normal_select.cur",
-      "alpha_area_72": 1172.35,
-      "bbox_72": [
-        16,
-        11,
-        56,
-        61
+      "naiwa_body_dim_72": 39.94,
+      "alpha_area_72": 1063.9,
+      "box_72": [
+        38,
+        48
       ],
       "hotspot_72": [
-        14,
-        14
+        15,
+        15
       ],
-      "sha256": "616dc7c6e4e7c32588af3c5e46ec3927651d2059342c68a54c0820af5aa7b8ae"
+      "canvas_fit": false,
+      "sha256": "e20f45debd4cd390caa96d70225e46a9250081628c79dd61346ebdc96e56a734"
     },
     {
       "group": "system",
-      "role": "IBeam",
+      "role": "文本选择",
       "file": "text_select.cur",
-      "alpha_area_72": 1170.57,
-      "bbox_72": [
-        18,
-        12,
-        54,
-        60
+      "naiwa_body_dim_72": 39.89,
+      "alpha_area_72": 1198.1,
+      "box_72": [
+        36,
+        48
       ],
       "hotspot_72": [
         36,
         36
       ],
-      "sha256": "58ee89c4d19fb36e79c96abd847b9875d35d27ff8f1ea53761955b6b1a7482bc"
+      "canvas_fit": false,
+      "sha256": "d6b040f21bc807048c3efdf684b0ab581efeef8cdcdac9fcef25fd0496f47592"
     },
     {
       "group": "system",
-      "role": "Hand",
+      "role": "链接选择",
       "file": "link_select.cur",
-      "alpha_area_72": 1170.95,
-      "bbox_72": [
-        8,
+      "naiwa_body_dim_72": 39.8,
+      "alpha_area_72": 738.9,
+      "box_72": [
+        46,
+        36
+      ],
+      "hotspot_72": [
         14,
+        21
+      ],
+      "canvas_fit": false,
+      "sha256": "4f42c413e382385b4964848f9ec4a361b45ee99ddabf83d9797936f2d8a0b7ea"
+    },
+    {
+      "group": "system",
+      "role": "后台运行",
+      "file": "working_in_background.cur",
+      "naiwa_body_dim_72": 39.91,
+      "alpha_area_72": 1565.8,
+      "box_72": [
         64,
+        48
+      ],
+      "hotspot_72": [
+        23,
+        39
+      ],
+      "canvas_fit": false,
+      "sha256": "194f51be52b70332b1f913ba24ffb8ea9de65418fd10349a06d533b8d7adc720"
+    },
+    {
+      "group": "system",
+      "role": "垂直调整",
+      "file": "vertical_resize.cur",
+      "naiwa_body_dim_72": 35.25,
+      "alpha_area_72": 1125.8,
+      "box_72": [
+        30,
+        70
+      ],
+      "hotspot_72": [
+        36,
+        36
+      ],
+      "canvas_fit": true,
+      "sha256": "f6e2a1e1b92faeb4cf1787a4fd5d77e259e97aef24f99e501897a46be2b510b0"
+    },
+    {
+      "group": "system",
+      "role": "水平调整",
+      "file": "horizontal_resize.cur",
+      "naiwa_body_dim_72": 39.91,
+      "alpha_area_72": 882.8,
+      "box_72": [
+        44,
+        37
+      ],
+      "hotspot_72": [
+        36,
+        36
+      ],
+      "canvas_fit": false,
+      "sha256": "1145e617676d0b96028014a69cd137ef78b8f1c9a5ee5569cbaa012530661faf"
+    },
+    {
+      "group": "system",
+      "role": "斜向调整1",
+      "file": "diagonal_resize_nwse.cur",
+      "naiwa_body_dim_72": 40.14,
+      "alpha_area_72": 896.8,
+      "box_72": [
+        50,
+        46
+      ],
+      "hotspot_72": [
+        36,
+        36
+      ],
+      "canvas_fit": false,
+      "sha256": "9934708638f5cea74baf353484677d10cbdbacbd860c7bb219ab8e2a258aeaea"
+    },
+    {
+      "group": "system",
+      "role": "斜向调整2",
+      "file": "diagonal_resize_nesw.cur",
+      "naiwa_body_dim_72": 39.97,
+      "alpha_area_72": 1294.3,
+      "box_72": [
+        56,
+        56
+      ],
+      "hotspot_72": [
+        36,
+        36
+      ],
+      "canvas_fit": false,
+      "sha256": "59530929b14fa980325c1d8891b5a538fda3a23eab6dbd0de02f04efd027bd55"
+    },
+    {
+      "group": "system",
+      "role": "移动",
+      "file": "move.cur",
+      "naiwa_body_dim_72": 40.02,
+      "alpha_area_72": 770.8,
+      "box_72": [
+        42,
+        38
+      ],
+      "hotspot_72": [
+        36,
+        36
+      ],
+      "canvas_fit": false,
+      "sha256": "745f5812c6f233ef2edc6aa6e52db8ecece2915a2ee4428070d77bd79a4b38d7"
+    },
+    {
+      "group": "system",
+      "role": "帮助选择",
+      "file": "help_select.cur",
+      "naiwa_body_dim_72": 40.04,
+      "alpha_area_72": 1444.5,
+      "box_72": [
+        41,
         58
       ],
       "hotspot_72": [
-        12,
-        12
-      ],
-      "sha256": "583bf0c0b1266cf8bea3a5f3b9358d30f70f6d2d5e9c319ece2718d508a0afd8"
-    },
-    {
-      "group": "system",
-      "role": "AppStarting",
-      "file": "working_in_background.cur",
-      "alpha_area_72": 1629.26,
-      "bbox_72": [
-        9,
-        13,
-        66,
-        55
-      ],
-      "hotspot_72": [
-        26,
-        36
-      ],
-      "sha256": "9537f23289b5822b5e12357770d4ce282a2c6572ea933e6476063f14aad82616"
-    },
-    {
-      "group": "system",
-      "role": "SizeNS",
-      "file": "vertical_resize.cur",
-      "alpha_area_72": 1170.12,
-      "bbox_72": [
         21,
-        1,
-        51,
-        71
+        7
       ],
-      "hotspot_72": [
-        36,
-        36
-      ],
-      "sha256": "cd5483654fc577b1c5330cb017693f3da3744420bfa35a969a2e8f5882ea25ac"
+      "canvas_fit": false,
+      "sha256": "83eef53c63d69ec7022a51f1360e9a202dd5a08e745a26d1920381b3505b9fd1"
     },
     {
       "group": "system",
-      "role": "SizeWE",
-      "file": "horizontal_resize.cur",
-      "alpha_area_72": 1169.62,
-      "bbox_72": [
-        11,
-        15,
-        61,
-        57
-      ],
-      "hotspot_72": [
-        36,
-        36
-      ],
-      "sha256": "0e0d0ba077a4a31ca23313dd56f0c40a23b0b7d80417abaa63cd753c89095c4c"
-    },
-    {
-      "group": "system",
-      "role": "SizeNWSE",
-      "file": "diagonal_resize_nwse.cur",
-      "alpha_area_72": 1171.32,
-      "bbox_72": [
-        8,
-        10,
-        64,
-        62
-      ],
-      "hotspot_72": [
-        36,
-        36
-      ],
-      "sha256": "adb1a5caf2ddb28c69a6ca39cbba21541a9a68df98af52a734f772056f4d4bc0"
-    },
-    {
-      "group": "system",
-      "role": "SizeNESW",
-      "file": "diagonal_resize_nesw.cur",
-      "alpha_area_72": 1170.46,
-      "bbox_72": [
-        9,
-        10,
-        63,
-        62
-      ],
-      "hotspot_72": [
-        36,
-        36
-      ],
-      "sha256": "ef5adbbbbf1cfda04c90a49e7d403e656030c29b600c3f9b84eea68658b16457"
-    },
-    {
-      "group": "system",
-      "role": "SizeAll",
-      "file": "move.cur",
-      "alpha_area_72": 1170.54,
-      "bbox_72": [
-        11,
-        13,
-        61,
-        59
-      ],
-      "hotspot_72": [
-        36,
-        36
-      ],
-      "sha256": "376b31e607815c3942587a9f0724f7019987e24399f2ccbfd1fd45ea00e16886"
-    },
-    {
-      "group": "system",
-      "role": "Help",
-      "file": "help_select.cur",
-      "alpha_area_72": 1170.23,
-      "bbox_72": [
-        20,
-        10,
-        56,
-        61
-      ],
-      "hotspot_72": [
-        13,
-        13
-      ],
-      "sha256": "808d173f55aea63c1bb58d3a5e6972e836848036d6d30813fc1916478166dfa7"
-    },
-    {
-      "group": "system",
-      "role": "No",
+      "role": "不可用",
       "file": "unavailable.cur",
-      "alpha_area_72": 1171.59,
-      "bbox_72": [
-        14,
-        15,
-        58,
-        57
+      "naiwa_body_dim_72": 39.98,
+      "alpha_area_72": 930.2,
+      "box_72": [
+        40,
+        38
       ],
       "hotspot_72": [
         36,
         35
       ],
-      "sha256": "850fb717934ec6a6b5f7443256d07f4dbdc718cec26c3d7eb03234dc24891d13"
+      "canvas_fit": false,
+      "sha256": "dbe1a6391383b189765c6a76980c1f8aa7641f3c5a149fd9c4c42bc1bad7c2db"
     },
     {
       "group": "system",
-      "role": "Wait",
+      "role": "忙碌",
       "file": "busy.cur",
-      "alpha_area_72": 1417.0,
-      "bbox_72": [
-        8,
-        14,
-        66,
-        58
+      "naiwa_body_dim_72": 39.89,
+      "alpha_area_72": 1592.1,
+      "box_72": [
+        64,
+        48
       ],
       "hotspot_72": [
-        25,
+        23,
+        39
+      ],
+      "canvas_fit": false,
+      "sha256": "14aa42e5bbdc368c8669b101034da8b134391f5a5cfa199e07e6c877a74a4ca6"
+    },
+    {
+      "group": "system",
+      "role": "候选选择",
+      "file": "alternate_select.cur",
+      "naiwa_body_dim_72": 32.3,
+      "alpha_area_72": 1101.8,
+      "box_72": [
+        33,
+        69
+      ],
+      "hotspot_72": [
+        34,
+        6
+      ],
+      "canvas_fit": true,
+      "sha256": "d2539e928470036aa9d292a0b0171cfd0f2c708855a0fd49532c4bcc09e1ce36"
+    },
+    {
+      "group": "system",
+      "role": "精确选择",
+      "file": "precision_select.cur",
+      "naiwa_body_dim_72": 39.94,
+      "alpha_area_72": 1080.2,
+      "box_72": [
+        40,
+        42
+      ],
+      "hotspot_72": [
+        36,
+        36
+      ],
+      "canvas_fit": false,
+      "sha256": "e61ef74087c0d1113249d7aed7ce93e18a4141727b5c2046fe78398063c23a6c"
+    },
+    {
+      "group": "system",
+      "role": "手写",
+      "file": "handwriting.cur",
+      "naiwa_body_dim_72": 40.0,
+      "alpha_area_72": 973.2,
+      "box_72": [
+        52,
         38
       ],
-      "sha256": "864cff47bd6334b24e63e13c4dcff2d857734ba86385007fd9d9f97d8dc64ce6"
-    },
-    {
-      "group": "system",
-      "role": "UpArrow",
-      "file": "alternate_select.cur",
-      "alpha_area_72": 1165.95,
-      "bbox_72": [
-        18,
-        0,
-        51,
-        70
-      ],
       "hotspot_72": [
-        36,
-        5
+        10,
+        19
       ],
-      "sha256": "07054da9bf06709653233560739d33a8f28bd8371bee378ab5c2b4f3f7be8632"
+      "canvas_fit": false,
+      "sha256": "54bbeed1b3a6e0070650a613b0352dec8b70152a066a6d7f960479d4317c177a"
     },
     {
       "group": "system",
-      "role": "Crosshair",
-      "file": "precision_select.cur",
-      "alpha_area_72": 1169.78,
-      "bbox_72": [
-        16,
-        14,
-        56,
-        58
-      ],
-      "hotspot_72": [
-        36,
-        36
-      ],
-      "sha256": "22667613ad581f36965530367cba8b365135066d87fb00b26e6df35bedd794ad"
-    },
-    {
-      "group": "system",
-      "role": "NWPen",
-      "file": "handwriting.cur",
-      "alpha_area_72": 1170.42,
-      "bbox_72": [
-        7,
-        16,
-        64,
-        56
-      ],
-      "hotspot_72": [
-        11,
-        11
-      ],
-      "sha256": "d5698141e5537d7710887759a69f6fc9d1eeabd5f36bc8cbaf29b0afcdff90bd"
-    },
-    {
-      "group": "system",
-      "role": "Pin",
+      "role": "位置选择",
       "file": "location_select.cur",
-      "alpha_area_72": 1167.82,
-      "bbox_72": [
-        12,
-        12,
-        60,
-        60
+      "naiwa_body_dim_72": 39.97,
+      "alpha_area_72": 1455.9,
+      "box_72": [
+        54,
+        54
       ],
       "hotspot_72": [
-        35,
-        57
+        41,
+        63
       ],
-      "sha256": "8e671270e3f2f48e827c326230cf61c1e54541706db03115fd3f71c8d5126cbb"
+      "canvas_fit": false,
+      "sha256": "6a55c5ab6fd0240ab58af914312e92a2d764d19627aa99428ce0071ca3dad0f1"
     },
     {
       "group": "system",
-      "role": "Person",
+      "role": "个人选择",
       "file": "person_select.cur",
-      "alpha_area_72": 1171.13,
-      "bbox_72": [
-        14,
-        12,
-        58,
-        60
+      "naiwa_body_dim_72": 40.05,
+      "alpha_area_72": 1227.0,
+      "box_72": [
+        46,
+        50
       ],
       "hotspot_72": [
         36,
         36
       ],
-      "sha256": "c9b00468219bdbbed178e3a953b7ec6456ff3f86da5d99a29245a2ea54efc181"
+      "canvas_fit": false,
+      "sha256": "23c34b23e67d9b09d8ebb63b5bd294f539c69c5b6aa0f7ab10087377da411c57"
     },
     {
       "group": "extra",
       "role": "移动对象",
       "file": "office-move.cur",
-      "alpha_area_72": 1159.22,
-      "bbox_72": [
-        14,
-        13,
-        54,
-        60
+      "naiwa_body_dim_72": 39.99,
+      "alpha_area_72": 1008.1,
+      "box_72": [
+        38,
+        44
       ],
       "hotspot_72": [
-        29,
+        31,
         30
       ],
-      "sha256": "e89cecb8a6f91cb9d25de32f3af0dfc64e9b2f2471c682874cace5527dcaf906"
+      "canvas_fit": false,
+      "sha256": "33c4501596d6dc92aa0af67c77cb85d4636f01ee7633e0f5902022b41d00e158"
     },
     {
       "group": "extra",
       "role": "正在抓取",
       "file": "grabbing.cur",
-      "alpha_area_72": 1160.11,
-      "bbox_72": [
-        12,
-        16,
-        62,
-        60
+      "naiwa_body_dim_72": 39.89,
+      "alpha_area_72": 798.6,
+      "box_72": [
+        42,
+        38
       ],
       "hotspot_72": [
-        22,
+        23,
         26
       ],
-      "sha256": "dcea2a1a0e2844c7aa36fcc0b53f80a6f073a1161f62f896528b02834f74b50d"
+      "canvas_fit": false,
+      "sha256": "98e1324c8827b1331c8b658d3e7a1ce87278aa8351416d52336715295bea39bf"
     },
     {
       "group": "extra",
       "role": "放大",
       "file": "zoom-in.cur",
-      "alpha_area_72": 1159.34,
-      "bbox_72": [
-        13,
-        10,
-        55,
-        62
+      "naiwa_body_dim_72": 40.06,
+      "alpha_area_72": 1436.2,
+      "box_72": [
+        46,
+        58
       ],
       "hotspot_72": [
-        24,
-        21
+        25,
+        19
       ],
-      "sha256": "b8e342f1631612d2177ae0b44022973f89fe027b719eeabe1b7ac10efba364b0"
+      "canvas_fit": false,
+      "sha256": "8630e3338de3a20696b49f9d6dfa31594425abc4b2ebfb86f6de5e0b197b8099"
     },
     {
       "group": "extra",
       "role": "缩小",
       "file": "zoom-out.cur",
-      "alpha_area_72": 1161.75,
-      "bbox_72": [
-        15,
-        11,
-        57,
-        61
+      "naiwa_body_dim_72": 40.02,
+      "alpha_area_72": 1621.9,
+      "box_72": [
+        50,
+        60
       ],
       "hotspot_72": [
-        27,
-        23
+        25,
+        20
       ],
-      "sha256": "c59ad92c8a3da8570b14a88031505a493771dd36b99533da1200ce7782a0163a"
+      "canvas_fit": false,
+      "sha256": "11b971f7b1ea78d4591e7d64306da1553273d0de548ef54d5ec7e1886bdb0272"
     },
     {
       "group": "extra",
       "role": "旋转对象",
       "file": "office-rotate.cur",
-      "alpha_area_72": 1160.2,
-      "bbox_72": [
-        11,
-        13,
-        58,
-        60
+      "naiwa_body_dim_72": 40.02,
+      "alpha_area_72": 1541.8,
+      "box_72": [
+        54,
+        56
       ],
       "hotspot_72": [
-        55,
-        24
+        60,
+        22
       ],
-      "sha256": "5ccb61f2be1fea640c65693dec0279999cb678114bebb247933556713dc86146"
+      "canvas_fit": false,
+      "sha256": "eaccd154b2ff0c471f14c456e5b4e4aa54b865955c1d5469639e319a3754f58a"
     },
     {
       "group": "extra",
       "role": "格式刷",
       "file": "format-painter.cur",
-      "alpha_area_72": 1160.49,
-      "bbox_72": [
-        14,
-        11,
-        57,
-        62
+      "naiwa_body_dim_72": 39.95,
+      "alpha_area_72": 878.3,
+      "box_72": [
+        38,
+        45
       ],
       "hotspot_72": [
-        15,
-        11
+        18,
+        14
       ],
-      "sha256": "c7629686c498a7daed4501cb1954389c3f15972d683529546aeb6abc8e1fbc5e"
+      "canvas_fit": false,
+      "sha256": "60cceaacc50e0c1e6e6d3d54f20b5d69773091c4accced113bf6275c33f4e6b8"
     },
     {
       "group": "extra",
       "role": "橡皮擦",
       "file": "eraser.cur",
-      "alpha_area_72": 1159.7,
-      "bbox_72": [
-        15,
-        12,
-        56,
-        60
+      "naiwa_body_dim_72": 40.04,
+      "alpha_area_72": 1161.5,
+      "box_72": [
+        42,
+        48
       ],
       "hotspot_72": [
-        22,
+        23,
         54
       ],
-      "sha256": "968d8fa53ef1d69a524b36bd54b8e9f6997fea8beac57e67ffb78971789d2841"
+      "canvas_fit": false,
+      "sha256": "dcb0baf96b16cd6d98d3ce711a642cc25e2d36401cb01e2400e26164db4b3448"
     },
     {
       "group": "extra",
       "role": "吸管",
       "file": "eyedropper.cur",
-      "alpha_area_72": 1161.27,
-      "bbox_72": [
-        13,
-        12,
-        55,
-        62
+      "naiwa_body_dim_72": 39.9,
+      "alpha_area_72": 1029.1,
+      "box_72": [
+        40,
+        47
       ],
       "hotspot_72": [
-        13,
+        16,
         15
       ],
-      "sha256": "07d21cdc66d00fb625f5261de0983e27d3812c43dd823240962dcc6f62c559c3"
+      "canvas_fit": false,
+      "sha256": "e04118dcb6e47f0b8fa83c9fd16819c1b7e5d867551066e16d8c36853b8ea725"
     },
     {
       "group": "extra",
       "role": "复制拖动",
       "file": "copy.cur",
-      "alpha_area_72": 1161.35,
-      "bbox_72": [
-        15,
-        14,
-        56,
-        60
+      "naiwa_body_dim_72": 40.08,
+      "alpha_area_72": 1084.1,
+      "box_72": [
+        40,
+        46
       ],
       "hotspot_72": [
-        15,
+        17,
         14
       ],
-      "sha256": "8088801d405564553fc93b6f82972c09e52e7c1b2619068ceef8ad65276d2b3f"
+      "canvas_fit": false,
+      "sha256": "0b886c0647e0021c6a936a7c77330e82702ee570bdc87ec2d430b34b6f70ba16"
     },
     {
       "group": "extra",
       "role": "选择行",
       "file": "row-select.cur",
-      "alpha_area_72": 1160.49,
-      "bbox_72": [
-        5,
-        19,
-        67,
-        55
+      "naiwa_body_dim_72": 39.95,
+      "alpha_area_72": 1206.8,
+      "box_72": [
+        64,
+        38
       ],
       "hotspot_72": [
-        66,
-        37
+        67,
+        36
       ],
-      "sha256": "323b235e7b2801d9ffbdd794015f0e1dd4aa1983f015d2c6a37696b76b2cc289"
+      "canvas_fit": false,
+      "sha256": "42641dffccee59650a1cca9acda25944b6afee3df6792ba9c05272eccf941f25"
     },
     {
       "group": "extra",
       "role": "选择列",
       "file": "column-select.cur",
-      "alpha_area_72": 1158.97,
-      "bbox_72": [
-        20,
-        9,
-        54,
-        64
+      "naiwa_body_dim_72": 39.99,
+      "alpha_area_72": 1451.3,
+      "box_72": [
+        40,
+        62
       ],
       "hotspot_72": [
-        32,
-        63
+        30,
+        66
       ],
-      "sha256": "f2aec21e39b132c959a9fa9cc0c8f1f382ffac3057b6e34c8ef3228428e4c2b2"
+      "canvas_fit": false,
+      "sha256": "a8bbfcfc2313fde38ac9d6c48ba73d96adf69e0282e0b9edd26bba2cc5231322"
     },
     {
       "group": "extra",
       "role": "竖排文字",
       "file": "vertical-text.cur",
-      "alpha_area_72": 1163.01,
-      "bbox_72": [
-        14,
-        12,
-        58,
-        55
+      "naiwa_body_dim_72": 39.93,
+      "alpha_area_72": 1072.1,
+      "box_72": [
+        44,
+        42
       ],
       "hotspot_72": [
         36,
-        46
+        48
       ],
-      "sha256": "2421eae07cc0b4a3d0c4b19f72ad2dde5c33072f2046cf0a81e5f85761b5a848"
+      "canvas_fit": false,
+      "sha256": "b1af99ce0d571420a804c228d85fc06e8742828d85148802793b44bb4c212edd"
     },
     {
       "group": "extra",
       "role": "创建快捷方式",
       "file": "alias-link.cur",
-      "alpha_area_72": 1159.45,
-      "bbox_72": [
-        10,
-        13,
-        64,
-        58
+      "naiwa_body_dim_72": 40.06,
+      "alpha_area_72": 1095.6,
+      "box_72": [
+        52,
+        44
       ],
       "hotspot_72": [
-        11,
-        13
+        10,
+        14
       ],
-      "sha256": "d5e93d68e579ad80346065b5a8821087b0e303face0e16e81485c348d0a520a0"
+      "canvas_fit": false,
+      "sha256": "edc62d97cb7285b803821873b3de856b0c633843e25d4aa1f33f6bc590be4528"
     },
     {
       "group": "extra",
       "role": "向左自动滚动",
       "file": "scroll-left.cur",
-      "alpha_area_72": 1159.71,
-      "bbox_72": [
-        10,
-        15,
-        60,
-        58
+      "naiwa_body_dim_72": 40.01,
+      "alpha_area_72": 1069.9,
+      "box_72": [
+        48,
+        42
       ],
       "hotspot_72": [
-        37,
-        37
+        38,
+        36
       ],
-      "sha256": "5d9c6810b34d26b9a5b02453e27fdbf685dc341845b729c5ca0df7ac5effbb23"
+      "canvas_fit": false,
+      "sha256": "ba68a60f4cee1414154d5934648b985862a31cfa53048729d640d6121bc10ae4"
     },
     {
       "group": "extra",
       "role": "向左上自动滚动",
       "file": "scroll-northwest.cur",
-      "alpha_area_72": 1160.28,
-      "bbox_72": [
-        13,
-        13,
-        55,
-        60
+      "naiwa_body_dim_72": 39.96,
+      "alpha_area_72": 1114.4,
+      "box_72": [
+        42,
+        48
       ],
       "hotspot_72": [
-        37,
-        37
+        39,
+        36
       ],
-      "sha256": "2b1b08f6849520e54d79096459258370205acba2947d5286303ffa714bcfcd0f"
+      "canvas_fit": false,
+      "sha256": "1ff58dd692c2c6d2df03807df7f328ddb55e9737a359f09ccb7e325cbb157cc5"
     },
     {
       "group": "extra",
       "role": "向右上自动滚动",
       "file": "scroll-northeast.cur",
-      "alpha_area_72": 1159.59,
-      "bbox_72": [
-        13,
-        12,
-        59,
-        60
+      "naiwa_body_dim_72": 40.06,
+      "alpha_area_72": 1575.1,
+      "box_72": [
+        55,
+        57
       ],
       "hotspot_72": [
         37,
         37
       ],
-      "sha256": "c4d5f9454b551a5cde35a8a1503284b09266a91b7f5e188c86bf3163bb8e7553"
+      "canvas_fit": false,
+      "sha256": "04c1183bb909fca2a628e127eabde040ccc0dc32d0cf8fe9eec10a6b12cf8c86"
     },
     {
       "group": "extra",
       "role": "向左下自动滚动",
       "file": "scroll-southwest.cur",
-      "alpha_area_72": 1161.53,
-      "bbox_72": [
-        11,
-        15,
-        58,
-        60
+      "naiwa_body_dim_72": 39.95,
+      "alpha_area_72": 1195.9,
+      "box_72": [
+        48,
+        46
       ],
       "hotspot_72": [
-        37,
-        37
+        38,
+        35
       ],
-      "sha256": "f6fc5c3ada11f4b8457c703c112544704b6137076f90301919216ce54700a243"
+      "canvas_fit": false,
+      "sha256": "ec923c0a38dd304ae7d33095094c1407407a7cf1e1c1d9fe754e5ea52ce9c388"
     },
     {
       "group": "extra",
       "role": "向右下自动滚动",
       "file": "scroll-southeast.cur",
-      "alpha_area_72": 1159.11,
-      "bbox_72": [
-        12,
-        14,
-        58,
-        56
+      "naiwa_body_dim_72": 39.97,
+      "alpha_area_72": 1302.1,
+      "box_72": [
+        50,
+        46
       ],
       "hotspot_72": [
-        37,
-        37
+        38,
+        38
       ],
-      "sha256": "53d448f0eb523a02f884a15824405952436bae6bff8f46df41aaee38a7b658a6"
+      "canvas_fit": false,
+      "sha256": "481d069fd58e9e39e3b6bed21862f94ad962abcd8664107faa67bc4381a4ee78"
     },
     {
       "group": "extra",
       "role": "选择单元格",
       "file": "cell-select.cur",
-      "alpha_area_72": 1159.59,
-      "bbox_72": [
-        13,
-        12,
-        59,
-        60
+      "naiwa_body_dim_72": 40.06,
+      "alpha_area_72": 1575.1,
+      "box_72": [
+        55,
+        57
       ],
       "hotspot_72": [
-        59,
-        12
+        62,
+        8
       ],
-      "sha256": "78897d96dda262cf2ee0366cdf1419e42b49728827611e623ac13f907350b1c5"
+      "canvas_fit": false,
+      "sha256": "857a430aada49e62e711c3d956ec5164c08e59b69f44e7086ad4a0b67edc977d"
     },
     {
       "group": "extra",
       "role": "隐藏页面空白",
       "file": "word-hide-whitespace.cur",
-      "alpha_area_72": 1159.25,
-      "bbox_72": [
-        16,
-        9,
-        56,
-        63
+      "naiwa_body_dim_72": 40.06,
+      "alpha_area_72": 1828.5,
+      "box_72": [
+        50,
+        68
       ],
       "hotspot_72": [
-        28,
+        25,
         36
       ],
-      "sha256": "94199795c8447d6d6d5244b1fd07ea477271424e1dbfa4c235a8324b01fea90e"
+      "canvas_fit": false,
+      "sha256": "ef11dbf60b8a60d7dc80580a51354c6d24d086d48186723865f2872d2a8f698a"
     },
     {
       "group": "extra",
       "role": "显示页面空白",
       "file": "word-show-whitespace.cur",
-      "alpha_area_72": 1159.82,
-      "bbox_72": [
-        18,
-        4,
-        54,
-        68
+      "naiwa_body_dim_72": 39.42,
+      "alpha_area_72": 1402.9,
+      "box_72": [
+        40,
+        70
       ],
       "hotspot_72": [
-        28,
+        27,
         36
       ],
-      "sha256": "5c88e1b5a64d1daba2f8540e4ccc9862d5bb777c8c83ec8cb4d175a7bd0a1191"
+      "canvas_fit": true,
+      "sha256": "79cd3f1142d43d1f97eadb63700897d70442b5827f201d5b898e666975788f7c"
     }
   ]
 }

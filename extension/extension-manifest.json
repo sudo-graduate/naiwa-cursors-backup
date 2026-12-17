@@ -3,87 +3,87 @@
   "files": [
     {
       "path": "cursors/office-move.cur",
-      "sha256": "e89cecb8a6f91cb9d25de32f3af0dfc64e9b2f2471c682874cace5527dcaf906"
+      "sha256": "33c4501596d6dc92aa0af67c77cb85d4636f01ee7633e0f5902022b41d00e158"
     },
     {
       "path": "cursors/grabbing.cur",
-      "sha256": "dcea2a1a0e2844c7aa36fcc0b53f80a6f073a1161f62f896528b02834f74b50d"
+      "sha256": "98e1324c8827b1331c8b658d3e7a1ce87278aa8351416d52336715295bea39bf"
     },
     {
       "path": "cursors/zoom-in.cur",
-      "sha256": "b8e342f1631612d2177ae0b44022973f89fe027b719eeabe1b7ac10efba364b0"
+      "sha256": "8630e3338de3a20696b49f9d6dfa31594425abc4b2ebfb86f6de5e0b197b8099"
     },
     {
       "path": "cursors/zoom-out.cur",
-      "sha256": "c59ad92c8a3da8570b14a88031505a493771dd36b99533da1200ce7782a0163a"
+      "sha256": "11b971f7b1ea78d4591e7d64306da1553273d0de548ef54d5ec7e1886bdb0272"
     },
     {
       "path": "cursors/office-rotate.cur",
-      "sha256": "5ccb61f2be1fea640c65693dec0279999cb678114bebb247933556713dc86146"
+      "sha256": "eaccd154b2ff0c471f14c456e5b4e4aa54b865955c1d5469639e319a3754f58a"
     },
     {
       "path": "cursors/format-painter.cur",
-      "sha256": "c7629686c498a7daed4501cb1954389c3f15972d683529546aeb6abc8e1fbc5e"
+      "sha256": "60cceaacc50e0c1e6e6d3d54f20b5d69773091c4accced113bf6275c33f4e6b8"
     },
     {
       "path": "cursors/eraser.cur",
-      "sha256": "968d8fa53ef1d69a524b36bd54b8e9f6997fea8beac57e67ffb78971789d2841"
+      "sha256": "dcb0baf96b16cd6d98d3ce711a642cc25e2d36401cb01e2400e26164db4b3448"
     },
     {
       "path": "cursors/eyedropper.cur",
-      "sha256": "07d21cdc66d00fb625f5261de0983e27d3812c43dd823240962dcc6f62c559c3"
+      "sha256": "e04118dcb6e47f0b8fa83c9fd16819c1b7e5d867551066e16d8c36853b8ea725"
     },
     {
       "path": "cursors/copy.cur",
-      "sha256": "8088801d405564553fc93b6f82972c09e52e7c1b2619068ceef8ad65276d2b3f"
+      "sha256": "0b886c0647e0021c6a936a7c77330e82702ee570bdc87ec2d430b34b6f70ba16"
     },
     {
       "path": "cursors/row-select.cur",
-      "sha256": "323b235e7b2801d9ffbdd794015f0e1dd4aa1983f015d2c6a37696b76b2cc289"
+      "sha256": "42641dffccee59650a1cca9acda25944b6afee3df6792ba9c05272eccf941f25"
     },
     {
       "path": "cursors/column-select.cur",
-      "sha256": "f2aec21e39b132c959a9fa9cc0c8f1f382ffac3057b6e34c8ef3228428e4c2b2"
+      "sha256": "a8bbfcfc2313fde38ac9d6c48ba73d96adf69e0282e0b9edd26bba2cc5231322"
     },
     {
       "path": "cursors/vertical-text.cur",
-      "sha256": "2421eae07cc0b4a3d0c4b19f72ad2dde5c33072f2046cf0a81e5f85761b5a848"
+      "sha256": "b1af99ce0d571420a804c228d85fc06e8742828d85148802793b44bb4c212edd"
     },
     {
       "path": "cursors/alias-link.cur",
-      "sha256": "d5e93d68e579ad80346065b5a8821087b0e303face0e16e81485c348d0a520a0"
+      "sha256": "edc62d97cb7285b803821873b3de856b0c633843e25d4aa1f33f6bc590be4528"
     },
     {
       "path": "cursors/scroll-left.cur",
-      "sha256": "5d9c6810b34d26b9a5b02453e27fdbf685dc341845b729c5ca0df7ac5effbb23"
+      "sha256": "ba68a60f4cee1414154d5934648b985862a31cfa53048729d640d6121bc10ae4"
     },
     {
       "path": "cursors/scroll-northwest.cur",
-      "sha256": "2b1b08f6849520e54d79096459258370205acba2947d5286303ffa714bcfcd0f"
+      "sha256": "1ff58dd692c2c6d2df03807df7f328ddb55e9737a359f09ccb7e325cbb157cc5"
     },
     {
       "path": "cursors/scroll-northeast.cur",
-      "sha256": "c4d5f9454b551a5cde35a8a1503284b09266a91b7f5e188c86bf3163bb8e7553"
+      "sha256": "04c1183bb909fca2a628e127eabde040ccc0dc32d0cf8fe9eec10a6b12cf8c86"
     },
     {
       "path": "cursors/scroll-southwest.cur",
-      "sha256": "f6fc5c3ada11f4b8457c703c112544704b6137076f90301919216ce54700a243"
+      "sha256": "ec923c0a38dd304ae7d33095094c1407407a7cf1e1c1d9fe754e5ea52ce9c388"
     },
     {
       "path": "cursors/scroll-southeast.cur",
-      "sha256": "53d448f0eb523a02f884a15824405952436bae6bff8f46df41aaee38a7b658a6"
+      "sha256": "481d069fd58e9e39e3b6bed21862f94ad962abcd8664107faa67bc4381a4ee78"
     },
     {
       "path": "cursors/cell-select.cur",
-      "sha256": "78897d96dda262cf2ee0366cdf1419e42b49728827611e623ac13f907350b1c5"
+      "sha256": "857a430aada49e62e711c3d956ec5164c08e59b69f44e7086ad4a0b67edc977d"
     },
     {
       "path": "cursors/word-hide-whitespace.cur",
-      "sha256": "94199795c8447d6d6d5244b1fd07ea477271424e1dbfa4c235a8324b01fea90e"
+      "sha256": "ef11dbf60b8a60d7dc80580a51354c6d24d086d48186723865f2872d2a8f698a"
     },
     {
       "path": "cursors/word-show-whitespace.cur",
-      "sha256": "5c88e1b5a64d1daba2f8540e4ccc9862d5bb777c8c83ec8cb4d175a7bd0a1191"
+      "sha256": "79cd3f1142d43d1f97eadb63700897d70442b5827f201d5b898e666975788f7c"
     },
     {
       "path": "bin/NaiwaCursorAppKeeper.exe",

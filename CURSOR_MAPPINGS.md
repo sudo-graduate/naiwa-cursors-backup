@@ -1,12 +1,12 @@
 # 奶蛙指针软件映射全表
 
-本文档记录本项目中**每一个软件的哪一个指针**被替换为了**哪一个奶蛙指针文件**，以及识别方式与 72 px 视觉大小统一说明。结构化数据见 `comparisons/app-cursor-mappings.json`。
+本文档记录本项目中**每一个软件的哪一个指针**被替换为了**哪一个奶蛙指针文件**，以及识别方式与视觉大小统一说明。结构化数据见 `comparisons/app-cursor-mappings.json`。
 
-## 视觉大小一致性原则
+## 视觉大小一致性原则（按奶蛙主体综合维度）
 
-- 全部光标均为 7 档分辨率（`32 / 48 / 64 / 72 / 96 / 128 / 256 px`），在 200% 缩放下实测使用 `72 × 72 px` 帧。
-- 原套装 17 个 Windows 系统指针保持不变（其中「忙碌」与「后台运行」保留此前为改善观感特意放大的比例）。
-- 扩展套装全部 **21 个**新增 `.cur` 均以原套装「正常选择」为基准进行等比面积归一，72 px 可见不透明面积严格落在 **1158.97 ～ 1163.01 px²**（详细逐项数据见 `extension/visual-size-review.json` 与 `visual-size-preview.png`）。
+- 全部 38 个光标（17 系统 + 21 扩展）均含 7 档分辨率（`32 / 48 / 64 / 72 / 96 / 128 / 256 px`），在 200% 缩放下实测使用 `72 × 72 px` 帧。
+- `working_in_background.cur`（后台运行）与 `busy.cur`（忙碌）蓝圈内部的白色背景与底部灰影已彻底抠为透明。
+- 视觉大小统一不再按「整个光标总像素数」，而是按**每个光标中奶蛙主体的综合维度**（60% 奶蛙主体凸包等效直径 + 40% 主体包围盒几何均值）等比归一至目标 **`40.0 px`**（35 个不受画布满高限制的光标严格落在 **`39.80 ～ 40.14 px`**；垂直调整、候选选择、显示页面空白 3 个纵向长箭头贴合 70 px 画布满高以防裁切，详细逐项数据见 `extension/visual-size-review.json` 与 `visual-size-preview.png`）。
 
 ## 生效范围（已挂钩的 64 位进程）
 
@@ -58,25 +58,25 @@ Word 许多表格、页间距、对象编辑指针独立存放在 `wwlib.dll` �
 
 | `wwlib.dll` 资源 ID | 原指针场景 | 替换为奶蛙指针 | 72 px 点击落点 |
 |---|---|---|---|
-| `1010` | 表格选择列（实心下箭头） | `extension/cursors/column-select.cur` | `(32, 63)` |
-| `1020` | 复制拖动 | `extension/cursors/copy.cur` | `(15, 14)` |
-| `1030`, `1340`, `1427`, `1428` | 移动图片 / 浮动对象 | `extension/cursors/office-move.cur` | `(29, 30)` |
-| `1140`, `1423` | 左侧选行 / 绘图选择箭头 | `cursors/normal_select.cur` | `(14, 14)` |
+| `1010` | 表格选择列（实心下箭头） | `extension/cursors/column-select.cur` | `(30, 66)` |
+| `1020` | 复制拖动 | `extension/cursors/copy.cur` | `(17, 14)` |
+| `1030`, `1340`, `1427`, `1428` | 移动图片 / 浮动对象 | `extension/cursors/office-move.cur` | `(31, 30)` |
+| `1140`, `1423` | 左侧选行 / 绘图选择箭头 | `cursors/normal_select.cur` | `(15, 15)` |
 | `1150` | 表格行高调整 | `cursors/vertical_resize.cur` | `(36, 36)` |
 | `1151` | 表格列宽调整 | `cursors/horizontal_resize.cur` | `(36, 36)` |
-| `1190` | 链接手指 | `cursors/link_select.cur` | `(12, 12)` |
-| `1200`, `1210`, `1220`, `1225`, `1380`, `1440` | 格式刷 | `extension/cursors/format-painter.cur` | `(15, 11)` |
-| `1270` | 放大 | `extension/cursors/zoom-in.cur` | `(24, 21)` |
-| `1310` | 缩小 | `extension/cursors/zoom-out.cur` | `(27, 23)` |
-| `1370` | 竖排文字 | `extension/cursors/vertical-text.cur` | `(36, 45)` |
-| `1424`, `1425`, `1426` | 旋转对象 | `extension/cursors/office-rotate.cur` | `(55, 24)` |
-| `1449` | 橡皮擦 | `extension/cursors/eraser.cur` | `(22, 54)` |
-| `1460` | 表格选择单元格（右上小黑箭头） | `extension/cursors/cell-select.cur` | `(59, 12)` |
-| `1461` | 显示页面空白（页间距向外双箭头） | `extension/cursors/word-show-whitespace.cur` | `(28, 36)` |
-| `1462` | 隐藏页面空白（页间距向内双箭头） | `extension/cursors/word-hide-whitespace.cur` | `(28, 36)` |
+| `1190` | 链接手指 | `cursors/link_select.cur` | `(14, 21)` |
+| `1200`, `1210`, `1220`, `1225`, `1380`, `1440` | 格式刷 | `extension/cursors/format-painter.cur` | `(18, 14)` |
+| `1270` | 放大 | `extension/cursors/zoom-in.cur` | `(25, 19)` |
+| `1310` | 缩小 | `extension/cursors/zoom-out.cur` | `(25, 20)` |
+| `1370` | 竖排文字 | `extension/cursors/vertical-text.cur` | `(36, 48)` |
+| `1424`, `1425`, `1426` | 旋转对象 | `extension/cursors/office-rotate.cur` | `(60, 22)` |
+| `1449` | 橡皮擦 | `extension/cursors/eraser.cur` | `(23, 54)` |
+| `1460` | 表格选择单元格（右上小黑箭头） | `extension/cursors/cell-select.cur` | `(62, 8)` |
+| `1461` | 显示页面空白（页间距向外双箭头） | `extension/cursors/word-show-whitespace.cur` | `(27, 36)` |
+| `1462` | 隐藏页面空白（页间距向内双箭头） | `extension/cursors/word-hide-whitespace.cur` | `(25, 36)` |
 | `1464` | 张手抓取 | `cursors/move.cur` | `(36, 36)` |
-| `1465` | 握拳抓取 | `extension/cursors/grabbing.cur` | `(22, 26)` |
-| `1471` | 吸管 | `extension/cursors/eyedropper.cur` | `(13, 15)` |
+| `1465` | 握拳抓取 | `extension/cursors/grabbing.cur` | `(23, 26)` |
+| `1471` | 吸管 | `extension/cursors/eyedropper.cur` | `(16, 15)` |
 
 ## 4. Microsoft Office 通用绘图指针（`oart.dll`，共 17 个资源 ID）
 

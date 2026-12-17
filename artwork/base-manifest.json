@@ -29,8 +29,8 @@
       "legacy_short_name": "pointer.cur",
       "meme_form": "抱着深灰大箭头",
       "hotspot_256": [
-        50.24,
-        50.24
+        53.76,
+        53.68
       ],
       "animated_suggested": false,
       "hotspot_256_original": [
@@ -40,7 +40,9 @@
       "adjustment_scale": [
         0.70801,
         0.70801
-      ]
+      ],
+      "naiwa_body_dim_72": 39.94,
+      "visible_alpha_area_72": 1063.9
     },
     {
       "id": 2,
@@ -52,8 +54,8 @@
       "legacy_short_name": "beam.cur",
       "meme_form": "抱 I 形光标、托腮思考",
       "hotspot_256": [
-        128.0,
-        128.0
+        127.88,
+        127.88
       ],
       "animated_suggested": false,
       "hotspot_256_original": [
@@ -63,7 +65,9 @@
       "adjustment_scale": [
         0.66797,
         0.66797
-      ]
+      ],
+      "naiwa_body_dim_72": 39.89,
+      "visible_alpha_area_72": 1198.1
     },
     {
       "id": 3,
@@ -75,8 +79,8 @@
       "legacy_short_name": "link.cur",
       "meme_form": "伸手指向左上方",
       "hotspot_256": [
-        41.63,
-        41.63
+        48.5,
+        76.0
       ],
       "animated_suggested": false,
       "hotspot_256_original": [
@@ -86,7 +90,9 @@
       "adjustment_scale": [
         0.78516,
         0.78516
-      ]
+      ],
+      "naiwa_body_dim_72": 39.8,
+      "visible_alpha_area_72": 738.9
     },
     {
       "id": 4,
@@ -98,8 +104,8 @@
       "legacy_short_name": "working.cur",
       "meme_form": "纯蓝环、捧腹大笑",
       "hotspot_256": [
-        92.34,
-        129.4
+        81.01,
+        137.29
       ],
       "animated_suggested": true,
       "hotspot_256_original": [
@@ -109,7 +115,9 @@
       "adjustment_scale": [
         0.69922,
         0.69922
-      ]
+      ],
+      "naiwa_body_dim_72": 39.91,
+      "visible_alpha_area_72": 1565.8
     },
     {
       "id": 5,
@@ -121,7 +129,7 @@
       "legacy_short_name": "vert.cur",
       "meme_form": "攀着上下双向箭头",
       "hotspot_256": [
-        128.0,
+        128.12,
         128.0
       ],
       "animated_suggested": false,
@@ -132,7 +140,9 @@
       "adjustment_scale": [
         0.99414,
         0.99414
-      ]
+      ],
+      "naiwa_body_dim_72": 35.25,
+      "visible_alpha_area_72": 1125.8
     },
     {
       "id": 6,
@@ -144,8 +154,8 @@
       "legacy_short_name": "horz.cur",
       "meme_form": "两臂拉开左右双向箭头",
       "hotspot_256": [
-        128.12,
-        128.12
+        128.0,
+        128.1
       ],
       "animated_suggested": false,
       "hotspot_256_original": [
@@ -155,7 +165,9 @@
       "adjustment_scale": [
         0.70801,
         0.70801
-      ]
+      ],
+      "naiwa_body_dim_72": 39.91,
+      "visible_alpha_area_72": 882.8
     },
     {
       "id": 7,
@@ -167,8 +179,8 @@
       "legacy_short_name": "dgn1.cur",
       "meme_form": "斜拽 ↖↘ 双向箭头",
       "hotspot_256": [
-        127.88,
-        127.88
+        127.77,
+        128.0
       ],
       "animated_suggested": false,
       "hotspot_256_original": [
@@ -178,7 +190,9 @@
       "adjustment_scale": [
         0.79199,
         0.79199
-      ]
+      ],
+      "naiwa_body_dim_72": 40.14,
+      "visible_alpha_area_72": 896.8
     },
     {
       "id": 8,
@@ -190,8 +204,8 @@
       "legacy_short_name": "dgn2.cur",
       "meme_form": "斜拽 ↙↗ 双向箭头",
       "hotspot_256": [
-        128.12,
-        128.12
+        128.0,
+        128.13
       ],
       "animated_suggested": false,
       "hotspot_256_original": [
@@ -201,7 +215,9 @@
       "adjustment_scale": [
         0.74316,
         0.74316
-      ]
+      ],
+      "naiwa_body_dim_72": 39.97,
+      "visible_alpha_area_72": 1294.3
     },
     {
       "id": 9,
@@ -213,8 +229,8 @@
       "legacy_short_name": "move.cur",
       "meme_form": "张开大手掌（画布抓手）",
       "hotspot_256": [
-        128.12,
-        128.12
+        128.0,
+        128.1
       ],
       "animated_suggested": false,
       "hotspot_256_original": [
@@ -224,7 +240,9 @@
       "adjustment_scale": [
         0.71191,
         0.71191
-      ]
+      ],
+      "naiwa_body_dim_72": 40.02,
+      "visible_alpha_area_72": 770.8
     },
     {
       "id": 10,
@@ -236,8 +254,8 @@
       "legacy_short_name": "help.cur",
       "meme_form": "抱箭头 + 大问号",
       "hotspot_256": [
-        46.38,
-        46.38
+        75.75,
+        26.5
       ],
       "animated_suggested": false,
       "hotspot_256_original": [
@@ -247,7 +265,9 @@
       "adjustment_scale": [
         0.74316,
         0.74316
-      ]
+      ],
+      "naiwa_body_dim_72": 40.04,
+      "visible_alpha_area_72": 1444.5
     },
     {
       "id": 11,
@@ -259,8 +279,8 @@
       "legacy_short_name": "unavailable.cur",
       "meme_form": "倒立、红色禁止符",
       "hotspot_256": [
-        126.63,
-        124.77
+        126.76,
+        124.99
       ],
       "animated_suggested": false,
       "hotspot_256_original": [
@@ -270,7 +290,9 @@
       "adjustment_scale": [
         0.62012,
         0.62012
-      ]
+      ],
+      "naiwa_body_dim_72": 39.98,
+      "visible_alpha_area_72": 930.2
     },
     {
       "id": 12,
@@ -282,8 +304,8 @@
       "legacy_short_name": "busy.cur",
       "meme_form": "蓝环带时钟指针、捧腹大笑",
       "hotspot_256": [
-        88.46,
-        135.46
+        80.78,
+        137.38
       ],
       "animated_suggested": true,
       "hotspot_256_original": [
@@ -293,7 +315,9 @@
       "adjustment_scale": [
         0.74609,
         0.74609
-      ]
+      ],
+      "naiwa_body_dim_72": 39.89,
+      "visible_alpha_area_72": 1592.1
     },
     {
       "id": 13,
@@ -305,8 +329,8 @@
       "legacy_short_name": "alternate.cur",
       "meme_form": "头顶向上箭头",
       "hotspot_256": [
-        127.88,
-        17.98
+        122.28,
+        20.55
       ],
       "animated_suggested": false,
       "hotspot_256_original": [
@@ -316,7 +340,9 @@
       "adjustment_scale": [
         0.99902,
         0.99902
-      ]
+      ],
+      "naiwa_body_dim_72": 32.3,
+      "visible_alpha_area_72": 1101.8
     },
     {
       "id": 14,
@@ -328,8 +354,8 @@
       "legacy_short_name": "precision.cur",
       "meme_form": "戴眼镜抱十字准星",
       "hotspot_256": [
-        128.12,
-        128.12
+        127.88,
+        127.87
       ],
       "animated_suggested": false,
       "hotspot_256_original": [
@@ -339,7 +365,9 @@
       "adjustment_scale": [
         0.60254,
         0.60254
-      ]
+      ],
+      "naiwa_body_dim_72": 39.94,
+      "visible_alpha_area_72": 1080.2
     },
     {
       "id": 15,
@@ -351,8 +379,8 @@
       "legacy_short_name": "handwriting.cur",
       "meme_form": "抱着大铅笔",
       "hotspot_256": [
-        39.9,
-        39.9
+        34.75,
+        69.0
       ],
       "animated_suggested": false,
       "hotspot_256_original": [
@@ -362,7 +390,9 @@
       "adjustment_scale": [
         0.7998,
         0.7998
-      ]
+      ],
+      "naiwa_body_dim_72": 40.0,
+      "visible_alpha_area_72": 973.2
     },
     {
       "id": 16,
@@ -374,8 +404,8 @@
       "legacy_short_name": "pin.cur",
       "meme_form": "手形 + 定位针",
       "hotspot_256": [
-        125.84,
-        202.53
+        145.0,
+        224.25
       ],
       "animated_suggested": false,
       "hotspot_256_original": [
@@ -385,7 +415,9 @@
       "adjustment_scale": [
         0.67871,
         0.67871
-      ]
+      ],
+      "naiwa_body_dim_72": 39.97,
+      "visible_alpha_area_72": 1455.9
     },
     {
       "id": 17,
@@ -397,8 +429,8 @@
       "legacy_short_name": "person.cur",
       "meme_form": "手形 + 小人",
       "hotspot_256": [
-        128.12,
-        128.12
+        128.51,
+        127.87
       ],
       "animated_suggested": false,
       "hotspot_256_original": [
@@ -408,7 +440,9 @@
       "adjustment_scale": [
         0.67676,
         0.67676
-      ]
+      ],
+      "naiwa_body_dim_72": 40.05,
+      "visible_alpha_area_72": 1227.0
     }
   ],
   "adjustment": {
