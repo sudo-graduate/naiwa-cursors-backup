@@ -81,6 +81,8 @@ int OfficeRole(WORD id) {
         case 2014: return SelectionBar;
         case 2026: return Unavailable;
         case 2048: case 2049: case 2050: return OfficeMove;
+        case 1150: case 2054: return RowResize;
+        case 1151: case 2053: return ColumnResize;
         case 2030: case 2031: case 2032: return OfficeRotate;
         case 2027: case 2028: case 2029: return FormatPainter;
         case 2041: case 2055: return Eraser;
@@ -104,14 +106,17 @@ bool OfficeProcess() {
 bool MatchesOfficeResource(HCURSOR cursor, const ICONINFOEXW& icon) {
     int width, height;
     if (!CursorDimensions(icon, width, height)) return false;
-    HMODULE module = GetModuleHandleW(L"oart.dll");
+    const bool wordResource = icon.wResID == 1150 || icon.wResID == 1151;
+    HMODULE module = GetModuleHandleW(wordResource ? L"wwlib.dll" : L"oart.dll");
     bool mustFree = false;
     if (!module) {
         // The isolated test opens the same signed Office resource as data.
         wchar_t test[2];
         if (!GetEnvironmentVariableW(L"NAIWA_CURSOR_EXTRAS_TEST", test, ARRAYSIZE(test))) return false;
-        module = LoadLibraryExW(L"C:\\Program Files\\Microsoft Office\\Root\\Office16\\oart.dll",
-                                nullptr, LOAD_LIBRARY_AS_DATAFILE);
+        const wchar_t* path = wordResource
+            ? L"C:\\Program Files\\Microsoft Office\\Root\\Office16\\wwlib.dll"
+            : L"C:\\Program Files\\Microsoft Office\\Root\\Office16\\oart.dll";
+        module = LoadLibraryExW(path, nullptr, LOAD_LIBRARY_AS_DATAFILE);
         mustFree = module != nullptr;
     }
     if (!module) return false;

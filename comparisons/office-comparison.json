@@ -242,15 +242,17 @@
   },
   {
     "id": 2053,
-    "replaced": false,
-    "file": null,
-    "label": "原样保留"
+    "replaced": true,
+    "file": "horizontal_resize.cur",
+    "label": "horizontal_resize.cur",
+    "image_difference": 0.0
   },
   {
     "id": 2054,
-    "replaced": false,
-    "file": null,
-    "label": "原样保留"
+    "replaced": true,
+    "file": "vertical_resize.cur",
+    "label": "vertical_resize.cur",
+    "image_difference": 0.0
   },
   {
     "id": 2055,

@@ -10,11 +10,11 @@
 - `extension/source/`：应用扩展程序源码及第三方许可；`extension/bin/` 包含对应的 Windows x64 程序。
 - `extra-cursor-preview.png` 和 `creative-poses.png`：新增图案预览。
 - `visual-size-preview.png` 和 `visual-size-adjustments.png`：35 种图案的同倍率检查与两处调整对照；`extension/visual-size-review.json` 保存尺寸、点击落点和校验值。
-- `comparisons/`：Windows、浏览器和 Office 原指针与奶蛙图案的对照图，以及对应的识别结果。
+- `comparisons/`：Windows、浏览器和 Office 原指针与奶蛙图案的对照图（包括 Word 表格行高、列宽），以及对应的识别结果。
 
 旋转图案是倒立推旋转箭头的奶蛙；抓取图案参考原套装的伸手姿势，将手握成拳头。18 个扩展图案以原有正常指针为参考统一视觉面积；握拳和向下箭头经过等比微调。忙碌与后台运行保留此前特意放大的效果。原有加载图案是静态 `.cur`。
 
-应用扩展只在当前用户选用 `NaiwaCursors` 方案时生效，针对 Office（PowerPoint、Word、Excel、Outlook）和 Chrome、Edge 中已识别的 64 位指针工作。PowerPoint 的移动、旋转和 Chrome 的抓取、放大状态已在原电脑实际验证。在原电脑检测的 53 个 Office 绘图资源中，15 个资源编号可匹配奶蛙，另 38 个在当前规则下仍保持原样；Windows 旧式光盘箭头也未替换。软件更新后资源可能变化，其他程序自绘或尚未识别的指针、游戏自己的指针仍由程序控制。
+应用扩展只在当前用户选用 `NaiwaCursors` 方案时生效，针对 Office（PowerPoint、Word、Excel、Outlook）和 Chrome、Edge 中已识别的 64 位指针工作。PowerPoint 的移动、旋转和 Chrome 的抓取、放大状态已在原电脑实际验证；Word 表格行高、列宽的专用指针通过资源级隔离测试，并映射到现有的奶蛙垂直、水平调整图案。在原电脑检测的 53 个 Office 绘图资源中，17 个资源编号可匹配奶蛙，另 36 个在当前规则下仍保持原样；Windows 旧式光盘箭头也未替换。软件更新后资源可能变化，其他程序自绘或尚未识别的指针、游戏自己的指针仍由程序控制。
 
 ## 在 Windows x64 电脑上恢复
 

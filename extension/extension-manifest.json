@@ -1,5 +1,5 @@
 {
-  "dllSha256": "e5f6b8edbebd61eb5c0a8b2690eacb2ecb43096763f07ba4482094abe7ea682b",
+  "dllSha256": "20b9c15be31c786260ad412e693d39e45b9236dd5cc858375bf4eefb45206e0c",
   "files": [
     {
       "path": "cursors/office-move.cur",
@@ -79,7 +79,7 @@
     },
     {
       "path": "bin/NaiwaAppHook64.dll",
-      "sha256": "e5f6b8edbebd61eb5c0a8b2690eacb2ecb43096763f07ba4482094abe7ea682b"
+      "sha256": "20b9c15be31c786260ad412e693d39e45b9236dd5cc858375bf4eefb45206e0c"
     }
   ]
 }
